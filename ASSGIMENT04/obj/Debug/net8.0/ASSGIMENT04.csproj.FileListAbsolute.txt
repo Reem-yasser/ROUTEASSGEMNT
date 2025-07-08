@@ -1,0 +1,14 @@
+D:\ROUTE .NET\Assignment\C#\4\ASSGIMENT04\ASSGIMENT04\bin\Debug\net8.0\ASSGIMENT04.exe
+D:\ROUTE .NET\Assignment\C#\4\ASSGIMENT04\ASSGIMENT04\bin\Debug\net8.0\ASSGIMENT04.deps.json
+D:\ROUTE .NET\Assignment\C#\4\ASSGIMENT04\ASSGIMENT04\bin\Debug\net8.0\ASSGIMENT04.runtimeconfig.json
+D:\ROUTE .NET\Assignment\C#\4\ASSGIMENT04\ASSGIMENT04\bin\Debug\net8.0\ASSGIMENT04.dll
+D:\ROUTE .NET\Assignment\C#\4\ASSGIMENT04\ASSGIMENT04\bin\Debug\net8.0\ASSGIMENT04.pdb
+D:\ROUTE .NET\Assignment\C#\4\ASSGIMENT04\ASSGIMENT04\obj\Debug\net8.0\ASSGIMENT04.GeneratedMSBuildEditorConfig.editorconfig
+D:\ROUTE .NET\Assignment\C#\4\ASSGIMENT04\ASSGIMENT04\obj\Debug\net8.0\ASSGIMENT04.AssemblyInfoInputs.cache
+D:\ROUTE .NET\Assignment\C#\4\ASSGIMENT04\ASSGIMENT04\obj\Debug\net8.0\ASSGIMENT04.AssemblyInfo.cs
+D:\ROUTE .NET\Assignment\C#\4\ASSGIMENT04\ASSGIMENT04\obj\Debug\net8.0\ASSGIMENT04.csproj.CoreCompileInputs.cache
+D:\ROUTE .NET\Assignment\C#\4\ASSGIMENT04\ASSGIMENT04\obj\Debug\net8.0\ASSGIMENT04.dll
+D:\ROUTE .NET\Assignment\C#\4\ASSGIMENT04\ASSGIMENT04\obj\Debug\net8.0\refint\ASSGIMENT04.dll
+D:\ROUTE .NET\Assignment\C#\4\ASSGIMENT04\ASSGIMENT04\obj\Debug\net8.0\ASSGIMENT04.pdb
+D:\ROUTE .NET\Assignment\C#\4\ASSGIMENT04\ASSGIMENT04\obj\Debug\net8.0\ASSGIMENT04.genruntimeconfig.cache
+D:\ROUTE .NET\Assignment\C#\4\ASSGIMENT04\ASSGIMENT04\obj\Debug\net8.0\ref\ASSGIMENT04.dll
