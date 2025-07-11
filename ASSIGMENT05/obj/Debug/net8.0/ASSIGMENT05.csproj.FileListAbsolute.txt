@@ -1,0 +1,14 @@
+D:\ROUTE .NET\Assignment\C#\5\ASSIGMENT05\ASSIGMENT05\bin\Debug\net8.0\ASSIGMENT05.exe
+D:\ROUTE .NET\Assignment\C#\5\ASSIGMENT05\ASSIGMENT05\bin\Debug\net8.0\ASSIGMENT05.deps.json
+D:\ROUTE .NET\Assignment\C#\5\ASSIGMENT05\ASSIGMENT05\bin\Debug\net8.0\ASSIGMENT05.runtimeconfig.json
+D:\ROUTE .NET\Assignment\C#\5\ASSIGMENT05\ASSIGMENT05\bin\Debug\net8.0\ASSIGMENT05.dll
+D:\ROUTE .NET\Assignment\C#\5\ASSIGMENT05\ASSIGMENT05\bin\Debug\net8.0\ASSIGMENT05.pdb
+D:\ROUTE .NET\Assignment\C#\5\ASSIGMENT05\ASSIGMENT05\obj\Debug\net8.0\ASSIGMENT05.GeneratedMSBuildEditorConfig.editorconfig
+D:\ROUTE .NET\Assignment\C#\5\ASSIGMENT05\ASSIGMENT05\obj\Debug\net8.0\ASSIGMENT05.AssemblyInfoInputs.cache
+D:\ROUTE .NET\Assignment\C#\5\ASSIGMENT05\ASSIGMENT05\obj\Debug\net8.0\ASSIGMENT05.AssemblyInfo.cs
+D:\ROUTE .NET\Assignment\C#\5\ASSIGMENT05\ASSIGMENT05\obj\Debug\net8.0\ASSIGMENT05.csproj.CoreCompileInputs.cache
+D:\ROUTE .NET\Assignment\C#\5\ASSIGMENT05\ASSIGMENT05\obj\Debug\net8.0\ASSIGMENT05.dll
+D:\ROUTE .NET\Assignment\C#\5\ASSIGMENT05\ASSIGMENT05\obj\Debug\net8.0\refint\ASSIGMENT05.dll
+D:\ROUTE .NET\Assignment\C#\5\ASSIGMENT05\ASSIGMENT05\obj\Debug\net8.0\ASSIGMENT05.pdb
+D:\ROUTE .NET\Assignment\C#\5\ASSIGMENT05\ASSIGMENT05\obj\Debug\net8.0\ASSIGMENT05.genruntimeconfig.cache
+D:\ROUTE .NET\Assignment\C#\5\ASSIGMENT05\ASSIGMENT05\obj\Debug\net8.0\ref\ASSIGMENT05.dll
