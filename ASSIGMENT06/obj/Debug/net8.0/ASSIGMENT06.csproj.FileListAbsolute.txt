@@ -1,0 +1,14 @@
+D:\ROUTE .NET\Assignment\C#\6\ASSIGMENT06\ASSIGMENT06\bin\Debug\net8.0\ASSIGMENT06.exe
+D:\ROUTE .NET\Assignment\C#\6\ASSIGMENT06\ASSIGMENT06\bin\Debug\net8.0\ASSIGMENT06.deps.json
+D:\ROUTE .NET\Assignment\C#\6\ASSIGMENT06\ASSIGMENT06\bin\Debug\net8.0\ASSIGMENT06.runtimeconfig.json
+D:\ROUTE .NET\Assignment\C#\6\ASSIGMENT06\ASSIGMENT06\bin\Debug\net8.0\ASSIGMENT06.dll
+D:\ROUTE .NET\Assignment\C#\6\ASSIGMENT06\ASSIGMENT06\bin\Debug\net8.0\ASSIGMENT06.pdb
+D:\ROUTE .NET\Assignment\C#\6\ASSIGMENT06\ASSIGMENT06\obj\Debug\net8.0\ASSIGMENT06.GeneratedMSBuildEditorConfig.editorconfig
+D:\ROUTE .NET\Assignment\C#\6\ASSIGMENT06\ASSIGMENT06\obj\Debug\net8.0\ASSIGMENT06.AssemblyInfoInputs.cache
+D:\ROUTE .NET\Assignment\C#\6\ASSIGMENT06\ASSIGMENT06\obj\Debug\net8.0\ASSIGMENT06.AssemblyInfo.cs
+D:\ROUTE .NET\Assignment\C#\6\ASSIGMENT06\ASSIGMENT06\obj\Debug\net8.0\ASSIGMENT06.csproj.CoreCompileInputs.cache
+D:\ROUTE .NET\Assignment\C#\6\ASSIGMENT06\ASSIGMENT06\obj\Debug\net8.0\ASSIGMENT06.dll
+D:\ROUTE .NET\Assignment\C#\6\ASSIGMENT06\ASSIGMENT06\obj\Debug\net8.0\refint\ASSIGMENT06.dll
+D:\ROUTE .NET\Assignment\C#\6\ASSIGMENT06\ASSIGMENT06\obj\Debug\net8.0\ASSIGMENT06.pdb
+D:\ROUTE .NET\Assignment\C#\6\ASSIGMENT06\ASSIGMENT06\obj\Debug\net8.0\ASSIGMENT06.genruntimeconfig.cache
+D:\ROUTE .NET\Assignment\C#\6\ASSIGMENT06\ASSIGMENT06\obj\Debug\net8.0\ref\ASSIGMENT06.dll
