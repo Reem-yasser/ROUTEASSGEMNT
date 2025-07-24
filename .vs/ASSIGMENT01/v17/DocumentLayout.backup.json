@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 1 SESSION 2\\ASSIGMENT01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C9E95734-9BA0-46AF-8A52-099777841B9E}|EMPLOYEE\\EMPLOYEE.csproj|d:\\route .net\\assignment\\oop\\assigment 1 session 2\\assigment01\\employee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9E95734-9BA0-46AF-8A52-099777841B9E}|EMPLOYEE\\EMPLOYEE.csproj|solutionrelative:employee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9E95734-9BA0-46AF-8A52-099777841B9E}|EMPLOYEE\\PART02.csproj|d:\\route .net\\assignment\\oop\\assigment 1 session 2\\assigment01\\employee\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9E95734-9BA0-46AF-8A52-099777841B9E}|EMPLOYEE\\PART02.csproj|solutionrelative:employee\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EMPLOYEE.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 1 SESSION 2\\ASSIGMENT01\\EMPLOYEE\\EMPLOYEE.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE\\EMPLOYEE.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 1 SESSION 2\\ASSIGMENT01\\EMPLOYEE\\EMPLOYEE.cs",
+              "RelativeToolTip": "EMPLOYEE\\EMPLOYEE.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswCAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T11:42:07.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 1 SESSION 2\\ASSIGMENT01\\EMPLOYEE\\Program.cs",
+              "RelativeDocumentMoniker": "EMPLOYEE\\Program.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 1 SESSION 2\\ASSIGMENT01\\EMPLOYEE\\Program.cs*",
+              "RelativeToolTip": "EMPLOYEE\\Program.cs*",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T11:40:04.266Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
