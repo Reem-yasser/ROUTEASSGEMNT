@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 3\\ASSIGMENT03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AD8F0D-AD6D-4845-AE68-047B974EC209}|PART02Q03\\PART02Q03.csproj|d:\\route .net\\assignment\\oop\\assigment 3\\assigment03\\part02q03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AD8F0D-AD6D-4845-AE68-047B974EC209}|PART02Q03\\PART02Q03.csproj|solutionrelative:part02q03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AD8F0D-AD6D-4845-AE68-047B974EC209}|PART02Q03\\PART02Q03.csproj|d:\\route .net\\assignment\\oop\\assigment 3\\assigment03\\part02q03\\emailnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AD8F0D-AD6D-4845-AE68-047B974EC209}|PART02Q03\\PART02Q03.csproj|solutionrelative:part02q03\\emailnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AD8F0D-AD6D-4845-AE68-047B974EC209}|PART02Q03\\PART02Q03.csproj|d:\\route .net\\assignment\\oop\\assigment 3\\assigment03\\part02q03\\pushnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AD8F0D-AD6D-4845-AE68-047B974EC209}|PART02Q03\\PART02Q03.csproj|solutionrelative:part02q03\\pushnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AD8F0D-AD6D-4845-AE68-047B974EC209}|PART02Q03\\PART02Q03.csproj|d:\\route .net\\assignment\\oop\\assigment 3\\assigment03\\part02q03\\smsnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AD8F0D-AD6D-4845-AE68-047B974EC209}|PART02Q03\\PART02Q03.csproj|solutionrelative:part02q03\\smsnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3AD8F0D-AD6D-4845-AE68-047B974EC209}|PART02Q03\\PART02Q03.csproj|d:\\route .net\\assignment\\oop\\assigment 3\\assigment03\\part02q03\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3AD8F0D-AD6D-4845-AE68-047B974EC209}|PART02Q03\\PART02Q03.csproj|solutionrelative:part02q03\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PushNotificationService.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 3\\ASSIGMENT03\\PART02Q03\\PushNotificationService.cs",
+              "RelativeDocumentMoniker": "PART02Q03\\PushNotificationService.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 3\\ASSIGMENT03\\PART02Q03\\PushNotificationService.cs",
+              "RelativeToolTip": "PART02Q03\\PushNotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T15:47:33.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 3\\ASSIGMENT03\\PART02Q03\\Program.cs",
+              "RelativeDocumentMoniker": "PART02Q03\\Program.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 3\\ASSIGMENT03\\PART02Q03\\Program.cs",
+              "RelativeToolTip": "PART02Q03\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAoAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T15:36:24.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SmsNotificationService.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 3\\ASSIGMENT03\\PART02Q03\\SmsNotificationService.cs",
+              "RelativeDocumentMoniker": "PART02Q03\\SmsNotificationService.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 3\\ASSIGMENT03\\PART02Q03\\SmsNotificationService.cs",
+              "RelativeToolTip": "PART02Q03\\SmsNotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T15:47:13.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmailNotificationService.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 3\\ASSIGMENT03\\PART02Q03\\EmailNotificationService.cs",
+              "RelativeDocumentMoniker": "PART02Q03\\EmailNotificationService.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 3\\ASSIGMENT03\\PART02Q03\\EmailNotificationService.cs",
+              "RelativeToolTip": "PART02Q03\\EmailNotificationService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T15:46:53.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "INotificationService.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 3\\ASSIGMENT03\\PART02Q03\\INotificationService.cs",
+              "RelativeDocumentMoniker": "PART02Q03\\INotificationService.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\OOP\\ASSIGMENT 3\\ASSIGMENT03\\PART02Q03\\INotificationService.cs",
+              "RelativeToolTip": "PART02Q03\\INotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T15:44:44.721Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
