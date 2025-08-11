@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|d:\\route .net\\assignment\\advanced c#\\2\\assigment02\\assigment02\\q04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|solutionrelative:assigment02\\q04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|d:\\route .net\\assignment\\advanced c#\\2\\assigment02\\assigment02\\q06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|solutionrelative:assigment02\\q06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|d:\\route .net\\assignment\\advanced c#\\2\\assigment02\\assigment02\\q05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|solutionrelative:assigment02\\q05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|d:\\route .net\\assignment\\advanced c#\\2\\assigment02\\assigment02\\q07.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|solutionrelative:assigment02\\q07.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|d:\\route .net\\assignment\\advanced c#\\2\\assigment02\\assigment02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|solutionrelative:assigment02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|d:\\route .net\\assignment\\advanced c#\\2\\assigment02\\assigment02\\q01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|solutionrelative:assigment02\\q01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|d:\\route .net\\assignment\\advanced c#\\2\\assigment02\\assigment02\\q02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|solutionrelative:assigment02\\q02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|d:\\route .net\\assignment\\advanced c#\\2\\assigment02\\assigment02\\q03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A39BEE1C-28F4-405D-8369-24C2C6141C69}|ASSIGMENT02\\ASSIGMENT02.csproj|solutionrelative:assigment02\\q03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Q04.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Q04.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT02\\Q04.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Q04.cs",
+              "RelativeToolTip": "ASSIGMENT02\\Q04.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T14:23:12.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Q01.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Q01.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT02\\Q01.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Q01.cs",
+              "RelativeToolTip": "ASSIGMENT02\\Q01.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:37:45.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Q07.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Q07.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT02\\Q07.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Q07.cs",
+              "RelativeToolTip": "ASSIGMENT02\\Q07.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T14:15:21.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Q06.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Q06.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT02\\Q06.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Q06.cs",
+              "RelativeToolTip": "ASSIGMENT02\\Q06.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T14:15:10.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Program.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT02\\Program.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Program.cs",
+              "RelativeToolTip": "ASSIGMENT02\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T12:48:18.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Q02.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Q02.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT02\\Q02.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Q02.cs",
+              "RelativeToolTip": "ASSIGMENT02\\Q02.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T13:47:54.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Q03.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Q03.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT02\\Q03.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Q03.cs",
+              "RelativeToolTip": "ASSIGMENT02\\Q03.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T14:01:41.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Q05.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Q05.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT02\\Q05.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\2\\ASSIGMENT02\\ASSIGMENT02\\Q05.cs",
+              "RelativeToolTip": "ASSIGMENT02\\Q05.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T14:10:29.965Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
