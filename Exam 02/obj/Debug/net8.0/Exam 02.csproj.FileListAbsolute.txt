@@ -1,0 +1,14 @@
+D:\ROUTE .NET\Assignment\ADVANCED C#\EXAM\Exam 02\Exam 02\obj\Debug\net8.0\Exam 02.GeneratedMSBuildEditorConfig.editorconfig
+D:\ROUTE .NET\Assignment\ADVANCED C#\EXAM\Exam 02\Exam 02\obj\Debug\net8.0\Exam 02.AssemblyInfoInputs.cache
+D:\ROUTE .NET\Assignment\ADVANCED C#\EXAM\Exam 02\Exam 02\obj\Debug\net8.0\Exam 02.AssemblyInfo.cs
+D:\ROUTE .NET\Assignment\ADVANCED C#\EXAM\Exam 02\Exam 02\obj\Debug\net8.0\Exam 02.csproj.CoreCompileInputs.cache
+D:\ROUTE .NET\Assignment\ADVANCED C#\EXAM\Exam 02\Exam 02\bin\Debug\net8.0\Exam 02.exe
+D:\ROUTE .NET\Assignment\ADVANCED C#\EXAM\Exam 02\Exam 02\bin\Debug\net8.0\Exam 02.deps.json
+D:\ROUTE .NET\Assignment\ADVANCED C#\EXAM\Exam 02\Exam 02\bin\Debug\net8.0\Exam 02.runtimeconfig.json
+D:\ROUTE .NET\Assignment\ADVANCED C#\EXAM\Exam 02\Exam 02\bin\Debug\net8.0\Exam 02.dll
+D:\ROUTE .NET\Assignment\ADVANCED C#\EXAM\Exam 02\Exam 02\bin\Debug\net8.0\Exam 02.pdb
+D:\ROUTE .NET\Assignment\ADVANCED C#\EXAM\Exam 02\Exam 02\obj\Debug\net8.0\Exam 02.dll
+D:\ROUTE .NET\Assignment\ADVANCED C#\EXAM\Exam 02\Exam 02\obj\Debug\net8.0\refint\Exam 02.dll
+D:\ROUTE .NET\Assignment\ADVANCED C#\EXAM\Exam 02\Exam 02\obj\Debug\net8.0\Exam 02.pdb
+D:\ROUTE .NET\Assignment\ADVANCED C#\EXAM\Exam 02\Exam 02\obj\Debug\net8.0\Exam 02.genruntimeconfig.cache
+D:\ROUTE .NET\Assignment\ADVANCED C#\EXAM\Exam 02\Exam 02\obj\Debug\net8.0\ref\Exam 02.dll

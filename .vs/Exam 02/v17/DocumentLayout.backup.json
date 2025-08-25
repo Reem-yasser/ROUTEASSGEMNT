@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|d:\\route .net\\assignment\\advanced c#\\exam\\exam 02\\exam 02\\true_false_q.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|solutionrelative:exam 02\\true_false_q.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|d:\\route .net\\assignment\\advanced c#\\exam\\exam 02\\exam 02\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|solutionrelative:exam 02\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|d:\\route .net\\assignment\\advanced c#\\exam\\exam 02\\exam 02\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|solutionrelative:exam 02\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|d:\\route .net\\assignment\\advanced c#\\exam\\exam 02\\exam 02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|solutionrelative:exam 02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|d:\\route .net\\assignment\\advanced c#\\exam\\exam 02\\exam 02\\practicalexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|solutionrelative:exam 02\\practicalexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|d:\\route .net\\assignment\\advanced c#\\exam\\exam 02\\exam 02\\mcq_q.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|solutionrelative:exam 02\\mcq_q.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|d:\\route .net\\assignment\\advanced c#\\exam\\exam 02\\exam 02\\finalexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|solutionrelative:exam 02\\finalexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|d:\\route .net\\assignment\\advanced c#\\exam\\exam 02\\exam 02\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|solutionrelative:exam 02\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|d:\\route .net\\assignment\\advanced c#\\exam\\exam 02\\exam 02\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB571720-A0EE-44D0-B8E5-5AF55A8241E4}|Exam 02\\Exam 02.csproj|solutionrelative:exam 02\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Exam.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\Exam.cs",
+              "RelativeDocumentMoniker": "Exam 02\\Exam.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\Exam.cs",
+              "RelativeToolTip": "Exam 02\\Exam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T23:46:35.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PracticalExam.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\PracticalExam.cs",
+              "RelativeDocumentMoniker": "Exam 02\\PracticalExam.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\PracticalExam.cs",
+              "RelativeToolTip": "Exam 02\\PracticalExam.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwBwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T23:49:23.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Question.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\Question.cs",
+              "RelativeDocumentMoniker": "Exam 02\\Question.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\Question.cs",
+              "RelativeToolTip": "Exam 02\\Question.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T03:40:42.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\Subject.cs",
+              "RelativeDocumentMoniker": "Exam 02\\Subject.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\Subject.cs",
+              "RelativeToolTip": "Exam 02\\Subject.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T23:52:16.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FinalExam.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\FinalExam.cs",
+              "RelativeDocumentMoniker": "Exam 02\\FinalExam.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\FinalExam.cs",
+              "RelativeToolTip": "Exam 02\\FinalExam.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAYwFsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T23:50:20.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\Program.cs",
+              "RelativeDocumentMoniker": "Exam 02\\Program.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\Program.cs",
+              "RelativeToolTip": "Exam 02\\Program.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAgwGAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T03:24:27.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "True_False_Q.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\True_False_Q.cs",
+              "RelativeDocumentMoniker": "Exam 02\\True_False_Q.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\True_False_Q.cs",
+              "RelativeToolTip": "Exam 02\\True_False_Q.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T03:46:01.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MCQ_Q.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\MCQ_Q.cs",
+              "RelativeDocumentMoniker": "Exam 02\\MCQ_Q.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\MCQ_Q.cs",
+              "RelativeToolTip": "Exam 02\\MCQ_Q.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T03:48:24.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Answer.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\Answer.cs",
+              "RelativeDocumentMoniker": "Exam 02\\Answer.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\EXAM\\Exam 02\\Exam 02\\Answer.cs",
+              "RelativeToolTip": "Exam 02\\Answer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T03:38:38.897Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
