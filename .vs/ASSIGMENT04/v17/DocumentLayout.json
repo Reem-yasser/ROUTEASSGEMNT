@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\4\\ASSIGMENT04\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A1ADAE-FE86-4F9F-B0DF-28916C0B4CF5}|ASSIGMENT04\\ASSIGMENT04.csproj|d:\\route .net\\assignment\\advanced c#\\4\\assigment04\\assigment04\\libraryengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2A1ADAE-FE86-4F9F-B0DF-28916C0B4CF5}|ASSIGMENT04\\ASSIGMENT04.csproj|solutionrelative:assigment04\\libraryengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A1ADAE-FE86-4F9F-B0DF-28916C0B4CF5}|ASSIGMENT04\\ASSIGMENT04.csproj|d:\\route .net\\assignment\\advanced c#\\4\\assigment04\\assigment04\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2A1ADAE-FE86-4F9F-B0DF-28916C0B4CF5}|ASSIGMENT04\\ASSIGMENT04.csproj|solutionrelative:assigment04\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A1ADAE-FE86-4F9F-B0DF-28916C0B4CF5}|ASSIGMENT04\\ASSIGMENT04.csproj|d:\\route .net\\assignment\\advanced c#\\4\\assigment04\\assigment04\\bookfunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2A1ADAE-FE86-4F9F-B0DF-28916C0B4CF5}|ASSIGMENT04\\ASSIGMENT04.csproj|solutionrelative:assigment04\\bookfunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A1ADAE-FE86-4F9F-B0DF-28916C0B4CF5}|ASSIGMENT04\\ASSIGMENT04.csproj|d:\\route .net\\assignment\\advanced c#\\4\\assigment04\\assigment04\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2A1ADAE-FE86-4F9F-B0DF-28916C0B4CF5}|ASSIGMENT04\\ASSIGMENT04.csproj|solutionrelative:assigment04\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LIBRARYENGINE.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\4\\ASSIGMENT04\\ASSIGMENT04\\LIBRARYENGINE.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT04\\LIBRARYENGINE.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\4\\ASSIGMENT04\\ASSIGMENT04\\LIBRARYENGINE.cs",
+              "RelativeToolTip": "ASSIGMENT04\\LIBRARYENGINE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T00:12:22.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BOOKFUNCTIONS.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\4\\ASSIGMENT04\\ASSIGMENT04\\BOOKFUNCTIONS.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT04\\BOOKFUNCTIONS.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\4\\ASSIGMENT04\\ASSIGMENT04\\BOOKFUNCTIONS.cs",
+              "RelativeToolTip": "ASSIGMENT04\\BOOKFUNCTIONS.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T00:11:18.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BOOK.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\4\\ASSIGMENT04\\ASSIGMENT04\\BOOK.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT04\\BOOK.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\4\\ASSIGMENT04\\ASSIGMENT04\\BOOK.cs",
+              "RelativeToolTip": "ASSIGMENT04\\BOOK.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswCIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T00:10:51.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\4\\ASSIGMENT04\\ASSIGMENT04\\Program.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT04\\Program.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ADVANCED C#\\4\\ASSIGMENT04\\ASSIGMENT04\\Program.cs",
+              "RelativeToolTip": "ASSIGMENT04\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T00:07:16.797Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
