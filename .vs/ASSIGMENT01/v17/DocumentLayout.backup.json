@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Migrations\\20251009171736_CreationOfTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ASSIGMENT01\\Migrations\\20251009171736_CreationOfTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|d:\\route .net\\assignment\\entity framwork core\\assigment01\\assigment01\\assigment01\\context\\itidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|solutionrelative:assigment01\\context\\itidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|d:\\route .net\\assignment\\entity framwork core\\assigment01\\assigment01\\assigment01\\models\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|solutionrelative:assigment01\\models\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Migrations\\20251009171445_CreationOfTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ASSIGMENT01\\Migrations\\20251009171445_CreationOfTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|d:\\route .net\\assignment\\entity framwork core\\assigment01\\assigment01\\assigment01\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|solutionrelative:assigment01\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|d:\\route .net\\assignment\\entity framwork core\\assigment01\\assigment01\\assigment01\\context\\courseconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|solutionrelative:assigment01\\context\\courseconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|d:\\route .net\\assignment\\entity framwork core\\assigment01\\assigment01\\assigment01\\models\\topic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|solutionrelative:assigment01\\models\\topic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|d:\\route .net\\assignment\\entity framwork core\\assigment01\\assigment01\\assigment01\\context\\studentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|solutionrelative:assigment01\\context\\studentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|d:\\route .net\\assignment\\entity framwork core\\assigment01\\assigment01\\assigment01\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|solutionrelative:assigment01\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|d:\\route .net\\assignment\\entity framwork core\\assigment01\\assigment01\\assigment01\\context\\stud_courseconfiguration .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|solutionrelative:assigment01\\context\\stud_courseconfiguration .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|d:\\route .net\\assignment\\entity framwork core\\assigment01\\assigment01\\assigment01\\context\\course_instconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|solutionrelative:assigment01\\context\\course_instconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|d:\\route .net\\assignment\\entity framwork core\\assigment01\\assigment01\\assigment01\\models\\stud_course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|solutionrelative:assigment01\\models\\stud_course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|d:\\route .net\\assignment\\entity framwork core\\assigment01\\assigment01\\assigment01\\models\\course_inst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|solutionrelative:assigment01\\models\\course_inst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|d:\\route .net\\assignment\\entity framwork core\\assigment01\\assigment01\\assigment01\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|solutionrelative:assigment01\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|d:\\route .net\\assignment\\entity framwork core\\assigment01\\assigment01\\assigment01\\migrations\\20251009160944_checkconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|solutionrelative:assigment01\\migrations\\20251009160944_checkconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|d:\\route .net\\assignment\\entity framwork core\\assigment01\\assigment01\\assigment01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91632272-0390-429A-9028-7AF16F85679B}|ASSIGMENT01\\ASSIGMENT01.csproj|solutionrelative:assigment01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251009171736_CreationOfTable.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Migrations\\20251009171736_CreationOfTable.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Migrations\\20251009171736_CreationOfTable.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Migrations\\20251009171736_CreationOfTable.cs",
+              "RelativeToolTip": "ASSIGMENT01\\Migrations\\20251009171736_CreationOfTable.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T17:17:36.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251009171445_CreationOfTables.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Migrations\\20251009171445_CreationOfTables.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Migrations\\20251009171445_CreationOfTables.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Migrations\\20251009171445_CreationOfTables.cs",
+              "RelativeToolTip": "ASSIGMENT01\\Migrations\\20251009171445_CreationOfTables.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T17:14:45.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ITIDbContext.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Context\\ITIDbContext.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Context\\ITIDbContext.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Context\\ITIDbContext.cs",
+              "RelativeToolTip": "ASSIGMENT01\\Context\\ITIDbContext.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAkwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:57:47.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CourseConfiguration.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Context\\CourseConfiguration.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Context\\CourseConfiguration.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Context\\CourseConfiguration.cs",
+              "RelativeToolTip": "ASSIGMENT01\\Context\\CourseConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T17:05:18.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Models\\Department.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Models\\Department.cs",
+              "RelativeToolTip": "ASSIGMENT01\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:20:22.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Topic.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Models\\Topic.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Models\\Topic.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Models\\Topic.cs",
+              "RelativeToolTip": "ASSIGMENT01\\Models\\Topic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:17:43.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentConfiguration.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Context\\StudentConfiguration.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Context\\StudentConfiguration.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Context\\StudentConfiguration.cs",
+              "RelativeToolTip": "ASSIGMENT01\\Context\\StudentConfiguration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T17:01:26.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Models\\Course.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Models\\Course.cs",
+              "RelativeToolTip": "ASSIGMENT01\\Models\\Course.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:17:03.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Instructor.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Models\\Instructor.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Models\\Instructor.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Models\\Instructor.cs",
+              "RelativeToolTip": "ASSIGMENT01\\Models\\Instructor.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:20:42.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Stud_CourseConfiguration .cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Context\\Stud_CourseConfiguration .cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Context\\Stud_CourseConfiguration .cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Context\\Stud_CourseConfiguration .cs",
+              "RelativeToolTip": "ASSIGMENT01\\Context\\Stud_CourseConfiguration .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:48:27.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Course_InstConfiguration.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Context\\Course_InstConfiguration.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Context\\Course_InstConfiguration.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Context\\Course_InstConfiguration.cs",
+              "RelativeToolTip": "ASSIGMENT01\\Context\\Course_InstConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:53:55.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Stud_Course.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Models\\Stud_Course.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Models\\Stud_Course.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Models\\Stud_Course.cs",
+              "RelativeToolTip": "ASSIGMENT01\\Models\\Stud_Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:20:06.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Course_Inst.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Models\\Course_Inst.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Models\\Course_Inst.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Models\\Course_Inst.cs",
+              "RelativeToolTip": "ASSIGMENT01\\Models\\Course_Inst.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:17:25.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Models\\Student.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Models\\Student.cs",
+              "RelativeToolTip": "ASSIGMENT01\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:13:20.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251009160944_Checkconnection.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Migrations\\20251009160944_Checkconnection.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Migrations\\20251009160944_Checkconnection.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Migrations\\20251009160944_Checkconnection.cs",
+              "RelativeToolTip": "ASSIGMENT01\\Migrations\\20251009160944_Checkconnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:09:44.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Program.cs",
+              "RelativeDocumentMoniker": "ASSIGMENT01\\Program.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\ENTITY FRAMWORK CORE\\ASSIGMENT01\\ASSIGMENT01\\ASSIGMENT01\\Program.cs",
+              "RelativeToolTip": "ASSIGMENT01\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:54:31.116Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
