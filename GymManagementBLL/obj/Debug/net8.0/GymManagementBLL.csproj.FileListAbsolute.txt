@@ -1,0 +1,15 @@
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\bin\Debug\net8.0\GymManagementBLL.deps.json
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\bin\Debug\net8.0\GymManagementBLL.dll
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\bin\Debug\net8.0\GymManagementBLL.pdb
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\bin\Debug\net8.0\GymManagementDAL.dll
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\bin\Debug\net8.0\GymManagementDAL.pdb
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net8.0\GymManagementBLL.csproj.AssemblyReference.cache
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net8.0\GymManagementBLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net8.0\GymManagementBLL.AssemblyInfoInputs.cache
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net8.0\GymManagementBLL.AssemblyInfo.cs
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net8.0\GymManagementBLL.csproj.CoreCompileInputs.cache
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net8.0\GymManag.CEDF2700.Up2Date
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net8.0\GymManagementBLL.dll
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net8.0\refint\GymManagementBLL.dll
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net8.0\GymManagementBLL.pdb
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net8.0\ref\GymManagementBLL.dll

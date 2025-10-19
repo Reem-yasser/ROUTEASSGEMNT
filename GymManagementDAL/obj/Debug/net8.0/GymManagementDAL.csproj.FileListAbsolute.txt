@@ -1,0 +1,14 @@
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\bin\Debug\net8.0\GymManagementDAL.deps.json
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\bin\Debug\net8.0\GymManagementDAL.runtimeconfig.json
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\bin\Debug\net8.0\GymManagementDAL.dll
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\bin\Debug\net8.0\GymManagementDAL.pdb
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net8.0\GymManagementDAL.csproj.AssemblyReference.cache
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net8.0\GymManagementDAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net8.0\GymManagementDAL.AssemblyInfoInputs.cache
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net8.0\GymManagementDAL.AssemblyInfo.cs
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net8.0\GymManagementDAL.csproj.CoreCompileInputs.cache
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net8.0\GymManagementDAL.dll
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net8.0\refint\GymManagementDAL.dll
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net8.0\GymManagementDAL.pdb
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net8.0\GymManagementDAL.genruntimeconfig.cache
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net8.0\ref\GymManagementDAL.dll

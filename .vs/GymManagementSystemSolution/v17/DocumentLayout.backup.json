@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Migrations\\20251019012605_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GymManagementDAL\\Data\\Migrations\\20251019012605_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D930977D-0407-40B3-9653-1F0294E4DA37}|GymManagementDAL\\GymManagementDAL.csproj|d:\\route .net\\assignment\\mvc\\mvcgymproject\\gymmanagementsystemsolution\\gymmanagementdal\\data\\configurations\\membersessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D930977D-0407-40B3-9653-1F0294E4DA37}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\data\\configurations\\membersessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D930977D-0407-40B3-9653-1F0294E4DA37}|GymManagementDAL\\GymManagementDAL.csproj|d:\\route .net\\assignment\\mvc\\mvcgymproject\\gymmanagementsystemsolution\\gymmanagementdal\\entities\\membersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D930977D-0407-40B3-9653-1F0294E4DA37}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\entities\\membersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D930977D-0407-40B3-9653-1F0294E4DA37}|GymManagementDAL\\GymManagementDAL.csproj|d:\\route .net\\assignment\\mvc\\mvcgymproject\\gymmanagementsystemsolution\\gymmanagementdal\\data\\configurations\\trainerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D930977D-0407-40B3-9653-1F0294E4DA37}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\data\\configurations\\trainerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Migrations\\20251019012316_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GymManagementDAL\\Data\\Migrations\\20251019012316_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D930977D-0407-40B3-9653-1F0294E4DA37}|GymManagementDAL\\GymManagementDAL.csproj|d:\\route .net\\assignment\\mvc\\mvcgymproject\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\interfaces\\itrainerrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D930977D-0407-40B3-9653-1F0294E4DA37}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\interfaces\\itrainerrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D930977D-0407-40B3-9653-1F0294E4DA37}|GymManagementDAL\\GymManagementDAL.csproj|d:\\route .net\\assignment\\mvc\\mvcgymproject\\gymmanagementsystemsolution\\gymmanagementdal\\repositories\\classes\\memberrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D930977D-0407-40B3-9653-1F0294E4DA37}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\repositories\\classes\\memberrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|d:\\route .net\\assignment\\mvc\\mvcgymproject\\gymmanagementsystemsolution\\gymmanagementpl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|solutionrelative:gymmanagementpl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D930977D-0407-40B3-9653-1F0294E4DA37}|GymManagementDAL\\GymManagementDAL.csproj|d:\\route .net\\assignment\\mvc\\mvcgymproject\\gymmanagementsystemsolution\\gymmanagementdal\\data\\context\\gymdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D930977D-0407-40B3-9653-1F0294E4DA37}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\data\\context\\gymdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251019012605_InitialCreate.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Migrations\\20251019012605_InitialCreate.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Migrations\\20251019012605_InitialCreate.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Migrations\\20251019012605_InitialCreate.cs",
+              "RelativeToolTip": "GymManagementDAL\\Data\\Migrations\\20251019012605_InitialCreate.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T01:26:05.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MemberSessionConfiguration.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\MemberSessionConfiguration.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Configurations\\MemberSessionConfiguration.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\MemberSessionConfiguration.cs",
+              "RelativeToolTip": "GymManagementDAL\\Data\\Configurations\\MemberSessionConfiguration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T01:25:02.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MemberSession.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\MemberSession.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Entities\\MemberSession.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Entities\\MemberSession.cs",
+              "RelativeToolTip": "GymManagementDAL\\Entities\\MemberSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T01:24:40.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20251019012316_InitialCreate.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Migrations\\20251019012316_InitialCreate.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Migrations\\20251019012316_InitialCreate.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Migrations\\20251019012316_InitialCreate.cs",
+              "RelativeToolTip": "GymManagementDAL\\Data\\Migrations\\20251019012316_InitialCreate.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T01:23:16.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TrainerConfiguration.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\TrainerConfiguration.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Configurations\\TrainerConfiguration.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Configurations\\TrainerConfiguration.cs",
+              "RelativeToolTip": "GymManagementDAL\\Data\\Configurations\\TrainerConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T01:20:13.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ITrainerRepositories.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\ITrainerRepositories.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Interfaces\\ITrainerRepositories.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Interfaces\\ITrainerRepositories.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Interfaces\\ITrainerRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T01:14:45.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MemberRepositories.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\MemberRepositories.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Repositories\\Classes\\MemberRepositories.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Repositories\\Classes\\MemberRepositories.cs",
+              "RelativeToolTip": "GymManagementDAL\\Repositories\\Classes\\MemberRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T01:13:44.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GymDbContext.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Context\\GymDbContext.cs",
+              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Context\\GymDbContext.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementDAL\\Data\\Context\\GymDbContext.cs",
+              "RelativeToolTip": "GymManagementDAL\\Data\\Context\\GymDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T00:58:46.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Program.cs",
+              "RelativeDocumentMoniker": "GymManagementPL\\Program.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Program.cs",
+              "RelativeToolTip": "GymManagementPL\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAewBAAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T00:57:33.434Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
