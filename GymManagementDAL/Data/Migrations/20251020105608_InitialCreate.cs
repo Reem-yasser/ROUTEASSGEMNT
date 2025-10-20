@@ -42,7 +42,7 @@ namespace GymManagementDAL.Data.Migrations
                     Name = table.Column<string>(type: "Varchar(50)", maxLength: 50, nullable: false),
                     Email = table.Column<string>(type: "Varchar(100)", maxLength: 100, nullable: false),
                     Phone = table.Column<string>(type: "Varchar(11)", maxLength: 11, nullable: false),
-                    DateofBirth = table.Column<DateOnly>(type: "date", nullable: false),
+                    DateOfBirth = table.Column<DateOnly>(type: "date", nullable: false),
                     Gender = table.Column<int>(type: "int", nullable: false),
                     BuildingNumber = table.Column<int>(type: "int", nullable: false),
                     Street = table.Column<string>(type: "Varchar(30)", maxLength: 30, nullable: false),
@@ -87,7 +87,7 @@ namespace GymManagementDAL.Data.Migrations
                     Name = table.Column<string>(type: "Varchar(50)", maxLength: 50, nullable: false),
                     Email = table.Column<string>(type: "Varchar(100)", maxLength: 100, nullable: false),
                     Phone = table.Column<string>(type: "Varchar(11)", maxLength: 11, nullable: false),
-                    DateofBirth = table.Column<DateOnly>(type: "date", nullable: false),
+                    DateOfBirth = table.Column<DateOnly>(type: "date", nullable: false),
                     Gender = table.Column<int>(type: "int", nullable: false),
                     BuildingNumber = table.Column<int>(type: "int", nullable: false),
                     Street = table.Column<string>(type: "Varchar(30)", maxLength: 30, nullable: false),
@@ -104,16 +104,15 @@ namespace GymManagementDAL.Data.Migrations
                 name: "Memberships",
                 columns: table => new
                 {
-                    MmberId = table.Column<int>(type: "int", nullable: false),
+                    MemberId = table.Column<int>(type: "int", nullable: false),
                     PlanId = table.Column<int>(type: "int", nullable: false),
                     EndDate = table.Column<DateTime>(type: "datetime2", nullable: false),
-                    MemberId = table.Column<int>(type: "int", nullable: false),
                     StartDate = table.Column<DateTime>(type: "datetime2", nullable: false, defaultValueSql: "GetDate()"),
                     UpdatedAt = table.Column<DateTime>(type: "datetime2", nullable: true)
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_Memberships", x => new { x.MmberId, x.PlanId });
+                    table.PrimaryKey("PK_Memberships", x => new { x.MemberId, x.PlanId });
                     table.ForeignKey(
                         name: "FK_Memberships_Members_MemberId",
                         column: x => x.MemberId,
@@ -205,11 +204,6 @@ namespace GymManagementDAL.Data.Migrations
                 table: "Members",
                 column: "Phone",
                 unique: true);
-
-            migrationBuilder.CreateIndex(
-                name: "IX_Memberships_MemberId",
-                table: "Memberships",
-                column: "MemberId");
 
             migrationBuilder.CreateIndex(
                 name: "IX_Memberships_PlanId",

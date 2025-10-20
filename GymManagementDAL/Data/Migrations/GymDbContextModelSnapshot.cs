@@ -83,7 +83,7 @@ namespace GymManagementDAL.Data.Migrations
                         .HasColumnName("JoinDate")
                         .HasDefaultValueSql("GETDATE()");
 
-                    b.Property<DateOnly>("DateofBirth")
+                    b.Property<DateOnly>("DateOfBirth")
                         .HasColumnType("date");
 
                     b.Property<string>("Email")
@@ -155,7 +155,7 @@ namespace GymManagementDAL.Data.Migrations
 
             modelBuilder.Entity("GYMMANGMENTDAL.Entities.Membership", b =>
                 {
-                    b.Property<int>("MmberId")
+                    b.Property<int>("MemberId")
                         .HasColumnType("int");
 
                     b.Property<int>("PlanId")
@@ -170,15 +170,10 @@ namespace GymManagementDAL.Data.Migrations
                     b.Property<DateTime>("EndDate")
                         .HasColumnType("datetime2");
 
-                    b.Property<int>("MemberId")
-                        .HasColumnType("int");
-
                     b.Property<DateTime?>("UpdatedAt")
                         .HasColumnType("datetime2");
 
-                    b.HasKey("MmberId", "PlanId");
-
-                    b.HasIndex("MemberId");
+                    b.HasKey("MemberId", "PlanId");
 
                     b.HasIndex("PlanId");
 
@@ -288,7 +283,7 @@ namespace GymManagementDAL.Data.Migrations
                         .HasColumnName("HireDate")
                         .HasDefaultValueSql("GETDATE()");
 
-                    b.Property<DateOnly>("DateofBirth")
+                    b.Property<DateOnly>("DateOfBirth")
                         .HasColumnType("date");
 
                     b.Property<string>("Email")

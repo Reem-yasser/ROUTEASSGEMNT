@@ -12,3 +12,4 @@ D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManage
 D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net8.0\GymManagementDAL.pdb
 D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net8.0\GymManagementDAL.genruntimeconfig.cache
 D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net8.0\ref\GymManagementDAL.dll
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net8.0\GymManagementDAL.sourcelink.json

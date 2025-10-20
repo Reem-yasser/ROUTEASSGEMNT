@@ -17,7 +17,7 @@ namespace GYMMANGMENTDAL.Data.Configurations
                 .HasColumnName("StartDate")
                 .HasDefaultValueSql("GetDate()");
 
-            builder.HasKey(x =>new {x.MmberId , x.PlanId });
+            builder.HasKey(x =>new {x.MemberId , x.PlanId });
             builder.Ignore(x => x.Id);
         }
     }

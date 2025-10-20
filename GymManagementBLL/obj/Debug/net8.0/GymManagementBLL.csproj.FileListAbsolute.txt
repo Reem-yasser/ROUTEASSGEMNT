@@ -13,3 +13,4 @@ D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManage
 D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net8.0\refint\GymManagementBLL.dll
 D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net8.0\GymManagementBLL.pdb
 D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net8.0\ref\GymManagementBLL.dll
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net8.0\GymManagementBLL.sourcelink.json

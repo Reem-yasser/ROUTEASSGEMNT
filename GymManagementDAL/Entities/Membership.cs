@@ -23,7 +23,7 @@ namespace GYMMANGMENTDAL.Entities
             }
         }
 
-        public int MmberId { get; set; }
+        public int MemberId { get; set; }
         public Member Member { get; set; } = null!;
 
         public int PlanId { get; set; }

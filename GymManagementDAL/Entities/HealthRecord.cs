@@ -13,7 +13,5 @@ namespace GYMMANGMENTDAL.Entities
         public string BloodType { get; set; } = null!;
         public string? Note { get; set; }
 
-
-
     }
 }

@@ -1,3 +1,5 @@
+using GymManagementDAL.Repositories.Classes;
+using GymManagementDAL.Repositories.Interfaces;
 using GYMMANGMENTDAL.Data.Contexts;
 using Microsoft.EntityFrameworkCore;
 namespace GymManagementPL
@@ -17,6 +19,10 @@ namespace GymManagementPL
                 option.UseSqlServer(builder.Configuration.GetConnectionString("DafaultConnection"));
             });
 
+            //builder.Services.AddScoped(typeof(IGenericRepository<>),typeof(GenericRepository<>));
+            //builder.Services.AddScoped<IPlanRepositories, PlanRepositories>();
+            
+            builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
 
             var app = builder.Build();
 
