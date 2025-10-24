@@ -1,7 +1,12 @@
+using GymManagementBLL;
+using GymManagementBLL.Services.Classes;
+using GymManagementBLL.Services.Interfaces;
+using GymManagementDAL.Data.DataSeed;
 using GymManagementDAL.Repositories.Classes;
 using GymManagementDAL.Repositories.Interfaces;
 using GYMMANGMENTDAL.Data.Contexts;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Identity.Client;
 namespace GymManagementPL
 {
     public class Program
@@ -23,8 +28,22 @@ namespace GymManagementPL
             //builder.Services.AddScoped<IPlanRepositories, PlanRepositories>();
             
             builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
+            builder.Services.AddScoped<ISessionRepository, SessionRepository>();
+            builder.Services.AddAutoMapper(x => x.AddProfile(new MappingProfiles()));
+            builder.Services.AddScoped<IAnalyticsService, AnalyticsService>();
 
             var app = builder.Build();
+
+
+            #region Migeate Database - Data Seeding
+            using var Scope = app.Services.CreateScope();
+            var dbContext = Scope.ServiceProvider.GetRequiredService<GymDbContext>();
+            var PendingMigrations = dbContext.Database.GetPendingMigrations();
+            if (PendingMigrations?.Any() ?? false)
+                dbContext.Database.Migrate();
+            GymDbContextSeeding.SeedData(dbContext);
+            #endregion
+
 
             // Configure the HTTP request pipeline.
             if (!app.Environment.IsDevelopment())
@@ -41,9 +60,14 @@ namespace GymManagementPL
 
             app.UseAuthorization();
 
+           
+
+           
+
+            //BaseUrl/Controller/Action/Id*optional*
             app.MapControllerRoute(
                 name: "default",
-                pattern: "{controller=Home}/{action=Index}/{id?}");
+                pattern: "{controller=Home}/{action=Index}/{id:int?}");
 
             app.Run();
         }

@@ -15,7 +15,7 @@ namespace GymManagementDAL.Repositories.Interfaces
     public interface IGenericRepository<TEntity> where TEntity : BaseEntity , new()
     {
         TEntity? GetById(int Id);
-        IEnumerable<TEntity> GetAll(Func<TEntity , bool>? Condition = null);
+        IEnumerable<TEntity> GetAll(Func<TEntity , bool>? Condition = null); // I can send parameter or not 
         void Add (TEntity entity);
         void Update (TEntity entity);
         void Delete (TEntity entity);

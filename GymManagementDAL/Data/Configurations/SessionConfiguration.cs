@@ -19,12 +19,12 @@ namespace GYMMANGMENTDAL.Data.Configurations
                 tb.HasCheckConstraint("SessionEndDateCheck", "EndDate > StartDate");
             });
 
-            builder.HasOne(x => x.SessionCategory)
+            builder.HasOne(x => x.Category)
                 .WithMany(x => x.Sessions)
                 .HasForeignKey(x => x.CategoryId);
 
-            builder.HasOne(x => x.SessionTrainer)
-                .WithMany(x => x.TrainerSession)
+            builder.HasOne(x => x.Trainer)
+                .WithMany(x => x.Sessions)
                 .HasForeignKey(x => x.TrainerId);
         }
     }

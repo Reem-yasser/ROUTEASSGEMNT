@@ -12,6 +12,6 @@ namespace GYMMANGMENTDAL.Entities
       // HireDate == CreatedAt of BaseEntity
       public Specialties Specialties { get; set; }
 
-        public ICollection<Session> TrainerSession { get; set; } = null!;
+      public ICollection<Session> Sessions { get; set; } = null!;
     }
 }

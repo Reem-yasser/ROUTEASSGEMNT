@@ -412,21 +412,21 @@ namespace GymManagementDAL.Data.Migrations
 
             modelBuilder.Entity("GYMMANGMENTDAL.Entities.Session", b =>
                 {
-                    b.HasOne("GYMMANGMENTDAL.Entities.Category", "SessionCategory")
+                    b.HasOne("GYMMANGMENTDAL.Entities.Category", "Category")
                         .WithMany("Sessions")
                         .HasForeignKey("CategoryId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("GYMMANGMENTDAL.Entities.Trainer", "SessionTrainer")
-                        .WithMany("TrainerSession")
+                    b.HasOne("GYMMANGMENTDAL.Entities.Trainer", "Trainer")
+                        .WithMany("Sessions")
                         .HasForeignKey("TrainerId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.Navigation("SessionCategory");
+                    b.Navigation("Category");
 
-                    b.Navigation("SessionTrainer");
+                    b.Navigation("Trainer");
                 });
 
             modelBuilder.Entity("GYMMANGMENTDAL.Entities.Trainer", b =>
@@ -491,7 +491,7 @@ namespace GymManagementDAL.Data.Migrations
 
             modelBuilder.Entity("GYMMANGMENTDAL.Entities.Trainer", b =>
                 {
-                    b.Navigation("TrainerSession");
+                    b.Navigation("Sessions");
                 });
 #pragma warning restore 612, 618
         }

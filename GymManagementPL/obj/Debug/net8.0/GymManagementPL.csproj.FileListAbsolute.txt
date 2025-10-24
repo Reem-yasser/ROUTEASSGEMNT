@@ -149,3 +149,4 @@ D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManage
 D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementPL\obj\Debug\net8.0\GymManagementPL.genruntimeconfig.cache
 D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementPL\obj\Debug\net8.0\ref\GymManagementPL.dll
 D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementPL\obj\Debug\net8.0\GymManagementPL.sourcelink.json
+D:\ROUTE .NET\Assignment\MVC\MVCGymProject\GymManagementSystemSolution\GymManagementPL\bin\Debug\net8.0\AutoMapper.dll
