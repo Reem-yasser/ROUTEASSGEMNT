@@ -1,0 +1,15 @@
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\ServiceAbstractionLayer\bin\Debug\net8.0\ServiceAbstractionLayer.deps.json
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\ServiceAbstractionLayer\bin\Debug\net8.0\ServiceAbstractionLayer.dll
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\ServiceAbstractionLayer\bin\Debug\net8.0\ServiceAbstractionLayer.pdb
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\ServiceAbstractionLayer\bin\Debug\net8.0\Shared.dll
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\ServiceAbstractionLayer\bin\Debug\net8.0\Shared.pdb
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\ServiceAbstractionLayer\obj\Debug\net8.0\ServiceAbstractionLayer.csproj.AssemblyReference.cache
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\ServiceAbstractionLayer\obj\Debug\net8.0\ServiceAbstractionLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\ServiceAbstractionLayer\obj\Debug\net8.0\ServiceAbstractionLayer.AssemblyInfoInputs.cache
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\ServiceAbstractionLayer\obj\Debug\net8.0\ServiceAbstractionLayer.AssemblyInfo.cs
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\ServiceAbstractionLayer\obj\Debug\net8.0\ServiceAbstractionLayer.csproj.CoreCompileInputs.cache
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\ServiceAbstractionLayer\obj\Debug\net8.0\ServiceA.CFC80F52.Up2Date
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\ServiceAbstractionLayer\obj\Debug\net8.0\ServiceAbstractionLayer.dll
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\ServiceAbstractionLayer\obj\Debug\net8.0\refint\ServiceAbstractionLayer.dll
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\ServiceAbstractionLayer\obj\Debug\net8.0\ServiceAbstractionLayer.pdb
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\ServiceAbstractionLayer\obj\Debug\net8.0\ref\ServiceAbstractionLayer.dll

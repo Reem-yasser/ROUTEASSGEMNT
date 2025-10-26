@@ -1,0 +1,11 @@
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Shared\bin\Debug\net8.0\Shared.deps.json
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Shared\bin\Debug\net8.0\Shared.dll
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Shared\bin\Debug\net8.0\Shared.pdb
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Shared\obj\Debug\net8.0\Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Shared\obj\Debug\net8.0\Shared.AssemblyInfoInputs.cache
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Shared\obj\Debug\net8.0\Shared.AssemblyInfo.cs
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Shared\obj\Debug\net8.0\Shared.csproj.CoreCompileInputs.cache
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Shared\obj\Debug\net8.0\Shared.dll
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Shared\obj\Debug\net8.0\refint\Shared.dll
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Shared\obj\Debug\net8.0\Shared.pdb
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Shared\obj\Debug\net8.0\ref\Shared.dll

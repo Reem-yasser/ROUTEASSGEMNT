@@ -1,0 +1,17 @@
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\bin\Debug\net8.0\PresentationLayer.deps.json
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\bin\Debug\net8.0\PresentationLayer.dll
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\bin\Debug\net8.0\PresentationLayer.pdb
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\bin\Debug\net8.0\ServiceAbstractionLayer.dll
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\bin\Debug\net8.0\Shared.dll
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\bin\Debug\net8.0\ServiceAbstractionLayer.pdb
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\bin\Debug\net8.0\Shared.pdb
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\obj\Debug\net8.0\PresentationLayer.csproj.AssemblyReference.cache
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\obj\Debug\net8.0\PresentationLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\obj\Debug\net8.0\PresentationLayer.AssemblyInfoInputs.cache
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\obj\Debug\net8.0\PresentationLayer.AssemblyInfo.cs
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\obj\Debug\net8.0\PresentationLayer.csproj.CoreCompileInputs.cache
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\obj\Debug\net8.0\Presenta.9C561136.Up2Date
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\obj\Debug\net8.0\PresentationLayer.dll
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\obj\Debug\net8.0\refint\PresentationLayer.dll
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\obj\Debug\net8.0\PresentationLayer.pdb
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresentationLayer\obj\Debug\net8.0\ref\PresentationLayer.dll

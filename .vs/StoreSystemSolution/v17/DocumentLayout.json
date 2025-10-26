@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7842D9D-DCA5-41A2-8949-F378105FD9B5}|StoreSystem\\StoreSystem.csproj|d:\\route .net\\assignment\\api\\session01\\storesystemsolution\\storesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7842D9D-DCA5-41A2-8949-F378105FD9B5}|StoreSystem\\StoreSystem.csproj|solutionrelative:storesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E84DA509-D703-4F28-BED5-E0901E85C34B}|Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj|d:\\route .net\\assignment\\api\\session01\\storesystemsolution\\infrastructure\\presistencelayer\\dataseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E84DA509-D703-4F28-BED5-E0901E85C34B}|Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj|solutionrelative:infrastructure\\presistencelayer\\dataseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E84DA509-D703-4F28-BED5-E0901E85C34B}|Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj|d:\\route .net\\assignment\\api\\session01\\storesystemsolution\\infrastructure\\presistencelayer\\data\\dataseed\\products.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E84DA509-D703-4F28-BED5-E0901E85C34B}|Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj|solutionrelative:infrastructure\\presistencelayer\\data\\dataseed\\products.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E84DA509-D703-4F28-BED5-E0901E85C34B}|Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj|d:\\route .net\\assignment\\api\\session01\\storesystemsolution\\infrastructure\\presistencelayer\\data\\dataseed\\brands.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E84DA509-D703-4F28-BED5-E0901E85C34B}|Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj|solutionrelative:infrastructure\\presistencelayer\\data\\dataseed\\brands.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E84DA509-D703-4F28-BED5-E0901E85C34B}|Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj|d:\\route .net\\assignment\\api\\session01\\storesystemsolution\\infrastructure\\presistencelayer\\data\\dataseed\\delivery.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E84DA509-D703-4F28-BED5-E0901E85C34B}|Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj|solutionrelative:infrastructure\\presistencelayer\\data\\dataseed\\delivery.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E84DA509-D703-4F28-BED5-E0901E85C34B}|Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj|d:\\route .net\\assignment\\api\\session01\\storesystemsolution\\infrastructure\\presistencelayer\\data\\dataseed\\types.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E84DA509-D703-4F28-BED5-E0901E85C34B}|Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj|solutionrelative:infrastructure\\presistencelayer\\data\\dataseed\\types.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E84DA509-D703-4F28-BED5-E0901E85C34B}|Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj|d:\\route .net\\assignment\\api\\session01\\storesystemsolution\\infrastructure\\presistencelayer\\presistencelayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E84DA509-D703-4F28-BED5-E0901E85C34B}|Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj|solutionrelative:infrastructure\\presistencelayer\\presistencelayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41CD7208-362F-4B75-9D59-583F91E145E7}|Core\\DomainLayer\\DomainLayer.csproj|d:\\route .net\\assignment\\api\\session01\\storesystemsolution\\core\\domainlayer\\contracts\\idataseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41CD7208-362F-4B75-9D59-583F91E145E7}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\contracts\\idataseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\StoreSystem\\Program.cs",
+              "RelativeDocumentMoniker": "StoreSystem\\Program.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\StoreSystem\\Program.cs",
+              "RelativeToolTip": "StoreSystem\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwCwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T20:49:06.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "products.json",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\Infrastructure\\PresistenceLayer\\Data\\DataSeed\\products.json",
+              "RelativeDocumentMoniker": "Infrastructure\\PresistenceLayer\\Data\\DataSeed\\products.json",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\Infrastructure\\PresistenceLayer\\Data\\DataSeed\\products.json",
+              "RelativeToolTip": "Infrastructure\\PresistenceLayer\\Data\\DataSeed\\products.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-25T20:33:58.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataSeeding.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\Infrastructure\\PresistenceLayer\\DataSeeding.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\PresistenceLayer\\DataSeeding.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\Infrastructure\\PresistenceLayer\\DataSeeding.cs",
+              "RelativeToolTip": "Infrastructure\\PresistenceLayer\\DataSeeding.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T20:16:39.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "brands.json",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\Infrastructure\\PresistenceLayer\\Data\\DataSeed\\brands.json",
+              "RelativeDocumentMoniker": "Infrastructure\\PresistenceLayer\\Data\\DataSeed\\brands.json",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\Infrastructure\\PresistenceLayer\\Data\\DataSeed\\brands.json",
+              "RelativeToolTip": "Infrastructure\\PresistenceLayer\\Data\\DataSeed\\brands.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-25T20:33:53.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "delivery.json",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\Infrastructure\\PresistenceLayer\\Data\\DataSeed\\delivery.json",
+              "RelativeDocumentMoniker": "Infrastructure\\PresistenceLayer\\Data\\DataSeed\\delivery.json",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\Infrastructure\\PresistenceLayer\\Data\\DataSeed\\delivery.json",
+              "RelativeToolTip": "Infrastructure\\PresistenceLayer\\Data\\DataSeed\\delivery.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-25T20:33:57.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "types.json",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\Infrastructure\\PresistenceLayer\\Data\\DataSeed\\types.json",
+              "RelativeDocumentMoniker": "Infrastructure\\PresistenceLayer\\Data\\DataSeed\\types.json",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\Infrastructure\\PresistenceLayer\\Data\\DataSeed\\types.json",
+              "RelativeToolTip": "Infrastructure\\PresistenceLayer\\Data\\DataSeed\\types.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-25T20:34:00.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PresistenceLayer",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj",
+              "RelativeToolTip": "Infrastructure\\PresistenceLayer\\PresistenceLayer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-25T20:16:29.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDataSeeding.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\Core\\DomainLayer\\Contracts\\IDataSeeding.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Contracts\\IDataSeeding.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\SESSION01\\StoreSystemSolution\\Core\\DomainLayer\\Contracts\\IDataSeeding.cs",
+              "RelativeToolTip": "Core\\DomainLayer\\Contracts\\IDataSeeding.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T20:15:29.067Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

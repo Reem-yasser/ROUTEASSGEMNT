@@ -1,0 +1,6 @@
+@StoreSystem_HostAddress = http://localhost:5080
+
+GET {{StoreSystem_HostAddress}}/api/weatherforecast/
+Accept: application/json
+
+###
