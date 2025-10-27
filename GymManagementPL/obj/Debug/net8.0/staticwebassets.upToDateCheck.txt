@@ -6,7 +6,7 @@ wwwroot\Files\plans.json
 wwwroot\images\about p1.jpg
 wwwroot\images\about p2.jpg
 wwwroot\images\about p3.jpg
-wwwroot\images\action dots.jpg
+wwwroot\images\action_dots.jpg
 wwwroot\images\card-header.jpg
 wwwroot\images\dumbbell.jpg
 wwwroot\images\edit.jpg
@@ -25,6 +25,7 @@ wwwroot\images\search icon.jpg
 wwwroot\images\star.svg
 wwwroot\images\Theo Vance.jpg
 wwwroot\images\twitter.jpg
+wwwroot\images\user.jpg
 wwwroot\images\why us images.jpg
 wwwroot\images\why us images.svg
 wwwroot\images\workout 1.jpg

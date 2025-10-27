@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace GymManagementBLL.ViewModels.MemberViewModels
 {
-    internal class MemberVeiwModel
+    public class MemberVeiwModel
     {
         public int Id { get; set; }
         public string? Photo { get; set; }

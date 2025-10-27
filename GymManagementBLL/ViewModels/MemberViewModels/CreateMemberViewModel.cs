@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace GymManagementBLL.ViewModels.MemberViewModels
 {
-    internal class CreateMemberViewModel
+    public class CreateMemberViewModel
     {
         [Required(ErrorMessage ="Name Is Required")]
         [StringLength(50,MinimumLength = 2, ErrorMessage ="Name Must Be Between 2 And 50 Char")]
@@ -25,7 +25,7 @@ namespace GymManagementBLL.ViewModels.MemberViewModels
 
         [Required(ErrorMessage = "Phone Is Required")]
         [Phone(ErrorMessage ="Invaild Phone Format")]
-        [RegularExpression(@"^(010|010|012|015)\d{8}$" , ErrorMessage ="Phone Number Must Be Vaild Egyption PhoneNumber")]
+        [RegularExpression(@"^(010|011|012|015)\d{8}$" , ErrorMessage ="Phone Number Must Be Vaild Egyption PhoneNumber")]
         [DataType(DataType.PhoneNumber)] 
         public string Phone { get; set; } = null!;
 

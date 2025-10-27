@@ -7,13 +7,13 @@ using System.Threading.Tasks;
 
 namespace GymManagementBLL.Services.Interfaces
 {
-    internal interface ITrainerService
+    public interface ITrainerService
     {
-        IEnumerable<TrainerViewModel> GetAllTrianers();
+        IEnumerable<TrainerViewModel> GetAllTrainers();
         bool CreateTrainer(CreateTrainerViewModel createdTrainer);
         TrainerViewModel? GetTrainerDetails(int TrainerId);
         TrainerToUpdateViewModel ? GetTrainerToUpdate (int TrainerId);
-        bool UpdateTrainerDetails(UpdatedTrainerViewModel updatedTrainer , int TrainerId);
+        bool UpdateTrainerDetails(TrainerToUpdateViewModel updatedTrainer , int TrainerId);
         bool RemoveTrainer(int TrainerId);
     }
 }
