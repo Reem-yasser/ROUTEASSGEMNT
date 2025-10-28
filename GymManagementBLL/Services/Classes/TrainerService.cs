@@ -1,5 +1,6 @@
 ﻿using AutoMapper;
 using GymManagementBLL.Services.Interfaces;
+using GymManagementBLL.ViewModels.MemberViewModels;
 using GymManagementBLL.ViewModels.TrainerViewModels;
 using GymManagementDAL.Repositories.Interfaces;
 using GYMMANGMENTDAL.Entities;
@@ -72,19 +73,61 @@ namespace GymManagementBLL.Services.Classes
             return _unitOfWork.SaveChanges()>0;
         }
 
+
+
+
+
+
         public bool UpdateTrainerDetails(TrainerToUpdateViewModel updatedTrainer, int TrainerId)
         {
             var Repo = _unitOfWork.GetRepository<Trainer>();
-            var TrainertoUpdate = Repo.GetById(TrainerId);
+            var TrainerToUpdate = Repo.GetById(TrainerId);
 
-            if(TrainertoUpdate is null ||IsEmailExists(updatedTrainer.Email)|| IsPhoneExists(updatedTrainer.Phone))  return false; 
+            var emailExist = _unitOfWork.GetRepository<Trainer>().GetAll(
+             m => m.Email == updatedTrainer.Email && m.Id != TrainerId);
 
-            _mapper.Map(updatedTrainer, TrainertoUpdate);
-            TrainertoUpdate.UpdatedAt = DateTime.Now;
+            var PhoneExist = _unitOfWork.GetRepository<Member>().GetAll(
+                m => m.Phone == updatedTrainer.Phone && m.Id != TrainerId);
 
-            Repo .Update(TrainertoUpdate);
+            if (emailExist.Any() || PhoneExist.Any()) return false;
+
+
+            if (TrainerToUpdate is null) return false;
+
+            _mapper.Map(updatedTrainer, TrainerToUpdate);
+            Repo.Update(TrainerToUpdate);
+            TrainerToUpdate.UpdatedAt = DateTime.Now;
+
             return _unitOfWork.SaveChanges() > 0;
 
+        }
+
+
+        public bool UpdateMemberDetails(int Id, MemberToUpdateViewModel UpdatedMember)
+        {
+            try
+            {
+                var emailexist = _unitOfWork.GetRepository<Member>()
+                    .GetAll(b => b.Email == UpdatedMember.Email && b.Id != Id);
+                var phoneexist = _unitOfWork.GetRepository<Member>()
+                    .GetAll(b => b.Phone == UpdatedMember.Phone && b.Id != Id);
+
+                if (emailexist.Any() || phoneexist.Any()) return false;
+
+                var memberRepo = _unitOfWork.GetRepository<Member>(); ;
+                var Member = memberRepo.GetById(Id);
+                if (Member == null) return false;
+
+                //_mapper.Map<Member>(MemberTOUpdate); // → Creates a NEW Member object from the DTO  , Map<T>()
+                _mapper.Map(UpdatedMember, Member); // → Updates the EXISTING Member object with values from the DTO , Map(source, destination)
+
+                memberRepo.Update(Member);
+                return _unitOfWork.SaveChanges() > 0;
+            }
+            catch
+            {
+                return false;
+            }
         }
 
         #region Helper Methods

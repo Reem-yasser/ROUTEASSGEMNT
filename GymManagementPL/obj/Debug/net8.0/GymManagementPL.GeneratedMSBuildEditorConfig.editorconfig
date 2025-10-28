@@ -60,12 +60,68 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVtYmVyXE1lbWJlckVkaXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
+[D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Plan/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGxhblxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Plan/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGxhblxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Plan/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGxhblxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Session/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2Vzc2lvblxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Session/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2Vzc2lvblxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Session/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2Vzc2lvblxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Session/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2Vzc2lvblxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Session/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2Vzc2lvblxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
 [D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
+[D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Shared/_AlterBoxScripts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BbHRlckJveFNjcmlwdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
 [D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Trainer/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5lclxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Trainer/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5lclxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Trainer/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5lclxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Trainer/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5lclxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/Trainer/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5lclxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/ROUTE .NET/Assignment/MVC/MVCGymProject/GymManagementSystemSolution/GymManagementPL/Views/_ViewImports.cshtml]

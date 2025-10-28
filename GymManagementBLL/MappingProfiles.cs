@@ -3,7 +3,6 @@ using GymManagementBLL.ViewModels.MemberViewModels;
 using GymManagementBLL.ViewModels.PlanViewModels;
 using GymManagementBLL.ViewModels.SessionViewModels;
 using GymManagementBLL.ViewModels.TrainerViewModels;
-using GymManagementSystemBLL.ViewModels.SessionViewModels;
 using GYMMANGMENTDAL.Entities;
 using Microsoft.EntityFrameworkCore.SqlServer.Design.Internal;
 using System;
@@ -41,6 +40,8 @@ namespace GymManagementBLL
 
 
             CreateMap<Session, UpdateSessionViewModel>().ReverseMap();
+            CreateMap<Trainer, TrainerSelectViewModel>();
+            CreateMap<Category, CategorySelectViewModel>().ForMember(dest => dest.Name, opt => opt.MapFrom(src => src.CategoryName));
         }
 
         private void MapMember()
@@ -100,7 +101,8 @@ namespace GymManagementBLL
                     Street = src.Street,
                     City = src.City
                 }));
-            CreateMap<Trainer, TrainerViewModel>();
+            CreateMap<Trainer, TrainerViewModel>()
+                .ForMember(dest=>dest.Address , opt=>opt.MapFrom(src => $"{src.Address.BuildingNumber}-{src.Address.Street}-{src.Address.City}"));
             CreateMap<Trainer, TrainerToUpdateViewModel>()
                 .ForMember(dist => dist.Street, opt => opt.MapFrom(src => src.Address.Street))
                 .ForMember(dist => dist.City, opt => opt.MapFrom(src => src.Address.City))
@@ -120,7 +122,7 @@ namespace GymManagementBLL
         
         private void MapPlan()
         {
-            CreateMap<Plan, PlanViewModel>();
+            CreateMap<Plan, PlanViewModel>().ForMember(dest => dest.PlanName, opt => opt.MapFrom(src => src.Name));
             CreateMap<Plan, UpdatePlanViewModel>().ForMember(dest => dest.PlanName, opt => opt.MapFrom(src => src.Name));
             CreateMap<UpdatePlanViewModel, Plan>()
            .ForMember(dest => dest.Name, opt => opt.Ignore())

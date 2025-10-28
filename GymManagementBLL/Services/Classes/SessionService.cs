@@ -2,7 +2,6 @@
 using GymManagementBLL.Services.Interfaces;
 using GymManagementBLL.ViewModels.SessionViewModels;
 using GymManagementDAL.Repositories.Interfaces;
-using GymManagementSystemBLL.ViewModels.SessionViewModels;
 using GYMMANGMENTDAL.Entities;
 using System;
 using System.Collections.Generic;
@@ -23,19 +22,18 @@ namespace GymManagementBLL.Services.Classes
            _mapper = mapper;
         }
 
-        public bool CreateSession(CreateSessionViewModel CreateSession)
+        public bool CreateSession(CreateSessionViewModel createSession)
         {
             try
             {
-                //Check if the Trianer Exists
-                //Check if the Category Exists
-                //Check if the StartDate Is Before EndDate
-                if (!IsTrianerExists(CreateSession.TrainerId) && !IsCategoryExists(CreateSession.CategoryId) && !IsDateTimeVaild(CreateSession.StartDate, CreateSession.EndDate))
-                    return false;
-                if (CreateSession.Capacity > 25 || CreateSession.Capacity < 0) return false;
+                var repo = _unitOfWork.GetRepository<Session>();
 
-                var SessionEntity = _mapper.Map<Session>(CreateSession);
-                _unitOfWork.GetRepository<Session>().Add(SessionEntity);
+                if (!IsTrianerExists(createSession.TrainerId)) return false;
+                if (!IsCategoryExists(createSession.CategoryId)) return false;
+                if (!IsDateTimeVaild(createSession.StartDate, createSession.EndDate)) return false;
+                var sessionEntity = _mapper.Map<Session>(createSession);
+                sessionEntity.CreatedAt = DateTime.Now;
+                repo.Add(sessionEntity);
                 return _unitOfWork.SaveChanges() > 0;
             }
             catch(Exception ex) 
@@ -49,7 +47,7 @@ namespace GymManagementBLL.Services.Classes
         public IEnumerable<SessionViewModel> GetAllSession()
         {
             var Sessions = _unitOfWork.SessionRepository.GetAllSessionsWithTrainerAndCategory();
-            if (Sessions.Any()) return [];
+            if (!Sessions.Any()) return [];
 
             #region Manual Mapping 
             //return Sessions.Select(S => new SessionViewModel
@@ -116,7 +114,7 @@ namespace GymManagementBLL.Services.Classes
                 if (!IsTrianerExists(UpdateSession.TrainerId)) return false ;
                 if (!IsDateTimeVaild(UpdateSession.StartDate , UpdateSession.EndDate )) return false ;
 
-                _mapper.Map<UpdateSessionViewModel>(Session);
+                _mapper.Map(UpdateSession, Session);
                 Session!.UpdatedAt = DateTime.Now;
                 _unitOfWork.SessionRepository.Update(Session);
                 return _unitOfWork.SaveChanges() > 0;
@@ -130,17 +128,16 @@ namespace GymManagementBLL.Services.Classes
             }
         }
 
-
-
         public bool RemoveSession(int SessionId)
         {
             try
             {
-                var Session = _unitOfWork.SessionRepository.GetById(SessionId);
-                if(Session is null) return false;
-                if(!IsSessionAvailableForRemoving(Session!)) return false ;
+                var Repo = _unitOfWork.GetRepository<Session>();
+                var session = Repo.GetById(SessionId);
+                if(session is null) return false;
+                if(!IsSessionAvailableForRemoving(session)) return false ;
 
-                _unitOfWork.SessionRepository.Delete(Session);
+                Repo.Delete(session);
                 return _unitOfWork.SaveChanges() > 0;
             }
             catch (Exception ex)
@@ -150,58 +147,86 @@ namespace GymManagementBLL.Services.Classes
             }
         }
 
+
+        public IEnumerable<TrainerSelectViewModel> GetTrainerForDropDown()
+        {
+           var Trainers=_unitOfWork.GetRepository<Trainer>().GetAll();
+            return _mapper.Map<IEnumerable<TrainerSelectViewModel>>(Trainers);
+        }
+
+        public IEnumerable<CategorySelectViewModel> GetCategoryForDropDown()
+        {
+            var Categories = _unitOfWork.GetRepository<Category>().GetAll();
+            return _mapper.Map<IEnumerable<CategorySelectViewModel>>(Categories);
+        }
+
+
+
+
+
         #region Helper methods
 
-        private  bool  IsTrianerExists (int TrainerId)
+        private bool  IsTrianerExists (int TrainerId)
         {
-            return _unitOfWork.GetRepository<Trainer>().GetById (TrainerId) is not null;
+            //return _unitOfWork.GetRepository<Trainer>().GetById (TrainerId) is not null;
+            var trainer = _unitOfWork.GetRepository<Trainer>().GetById(TrainerId);
+            return trainer is null ? false : true;
 
         }
 
         private bool IsCategoryExists(int CategoryId)
         {
-            return _unitOfWork.GetRepository<Trainer>().GetById(CategoryId) is not null;
+            //return _unitOfWork.GetRepository<Trainer>().GetById(CategoryId) is not null;
+            var category = _unitOfWork.GetRepository<Category>().GetById(CategoryId);
+            return category is null ? false : true;
 
         }
         private bool IsDateTimeVaild(DateTime StartDate , DateTime EndDate)
         {
-            return StartDate < EndDate;
+            return EndDate > StartDate && DateTime.Now < StartDate;
 
         }
 
 
         private bool IsSessionAvailableForUpdating (Session session)
         {
-            if (session is null) return false;
+            //if (session is null) return false;
             // SESSION COMPLETED - NO UPDATED ALLOWED
-            if (session.EndDate < DateTime.Now) return false;
+            //if (session.EndDate < DateTime.Now) return false;
 
             // SESSION STARTED - NO UPDATED ALLOWED
-            if (session.StartDate <= DateTime.Now) return false;
+            //if (session.StartDate <= DateTime.Now) return false;
 
             // SESSION HAS ACTIVE BOOKING - NO UPDATED ALLOWED
-            var HasActiveBooking = _unitOfWork.SessionRepository.GetCountOfBookedSlots(session.Id)>0;  
-            if (HasActiveBooking) return false;
+            //var HasActiveBooking = _unitOfWork.SessionRepository.GetCountOfBookedSlots(session.Id)>0;  
+            //if (HasActiveBooking) return false;
 
-            return true;
+            //return true;
+            return session.StartDate > DateTime.Now &&
+           _unitOfWork.SessionRepository.GetCountOfBookedSlots(session.Id) == 0;
         }
         private bool IsSessionAvailableForRemoving (Session session)
         {
-            if (session is null) return false;
+            //if (session is null) return false;
 
-            // SESSION STARTED - NO UPDATED ALLOWED
-            if (session.StartDate <= DateTime.Now && session.EndDate > DateTime.Now) return false;
+            //// SESSION STARTED - NO UPDATED ALLOWED
+            //if (session.StartDate <= DateTime.Now && session.EndDate > DateTime.Now) return false;
 
-            // SESSION IS UPCOMING
-            if (session.StartDate > DateTime.Now) return false;
+            //// SESSION IS UPCOMING
+            //if (session.StartDate > DateTime.Now) return false;
 
-            // SESSION HAS ACTIVE BOOKING - NO UPDATED ALLOWED
-            var HasActiveBooking = _unitOfWork.SessionRepository.GetCountOfBookedSlots(session.Id)>0;  
-            if (HasActiveBooking) return false;
+            //// SESSION HAS ACTIVE BOOKING - NO UPDATED ALLOWED
+            //var HasActiveBooking = _unitOfWork.SessionRepository.GetCountOfBookedSlots(session.Id) > 0;
+            //if (HasActiveBooking) return false;
+            //return true;
 
-            return true;
-        }
+            //  Only completed sessions with no bookings
+            return session.EndDate < DateTime.Now &&
+                   _unitOfWork.SessionRepository.GetCountOfBookedSlots(session.Id) == 0;
 
+        } 
+
+   
         #endregion
     }
 }

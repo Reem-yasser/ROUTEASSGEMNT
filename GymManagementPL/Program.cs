@@ -32,6 +32,10 @@ namespace GymManagementPL
             builder.Services.AddAutoMapper(x => x.AddProfile(new MappingProfiles()));
             builder.Services.AddScoped<IAnalyticsService, AnalyticsService>();
             builder.Services.AddScoped<IMemberServices,MemberServices>();
+            builder.Services.AddScoped<ITrainerService,TrainerService>();
+            builder.Services.AddScoped<IPlanService,PlanService>();
+            builder.Services.AddScoped<ISessionService,SessionService>();
+
 
             var app = builder.Build();
 

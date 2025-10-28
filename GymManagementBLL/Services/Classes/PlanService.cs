@@ -65,19 +65,14 @@ namespace GymManagementBLL.Services.Classes
         //soft delete
         public bool ToggleStatus(int PlanId)
         {
-            var rep = _unitOfWork.GetRepository<Plan>();
-            var plan = rep.GetById(PlanId);
-            if (plan is null || HasActiveMemberships(PlanId))  return false; 
-
-            plan.IsActive = plan.IsActive==true ? false :true ;
-            plan.UpdatedAt = DateTime.Now;
-            ////hea hea 
-            //if(plan.IsActive)
-            //    plan.IsActive = false ;
-            //else
-            //    plan.IsActive = true ;
+           
             try
             {
+                var rep = _unitOfWork.GetRepository<Plan>();
+                var plan = rep.GetById(PlanId);
+                if (plan is null || HasActiveMemberships(PlanId)) return false;
+                plan.IsActive = plan.IsActive == true ? false : true;
+                plan.UpdatedAt = DateTime.Now;
                 rep.Update(plan);
                 return _unitOfWork.SaveChanges()>0;
             }
@@ -93,8 +88,11 @@ namespace GymManagementBLL.Services.Classes
         private bool HasActiveMemberships (int PlanId)
         {
             var ActiveMemberships = _unitOfWork.GetRepository<Membership>()
-                .GetAll(x=>x.PlanId==PlanId && x.Status=="Active"); 
-            return ActiveMemberships.Any();
+                .GetAll(x=>x.PlanId==PlanId && x.Status== "Active");
+            if (ActiveMemberships.Any())
+                return true;
+            else
+                return false;
 
         }
         #endregion
