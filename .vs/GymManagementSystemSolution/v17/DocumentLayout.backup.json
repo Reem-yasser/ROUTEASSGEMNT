@@ -3,97 +3,65 @@
   "WorkspaceRootPath": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1C3DD8DE-1B51-43B3-A9EF-503FCA24A2A9}|GymManagementBLL\\GymManagementBLL.csproj|d:\\route .net\\assignment\\mvc\\mvcgymproject\\gymmanagementsystemsolution\\gymmanagementbll\\services\\classes\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C3DD8DE-1B51-43B3-A9EF-503FCA24A2A9}|GymManagementBLL\\GymManagementBLL.csproj|solutionrelative:gymmanagementbll\\services\\classes\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|d:\\route .net\\assignment\\mvc\\mvcgymproject\\gymmanagementsystemsolution\\gymmanagementpl\\views\\booking\\getmembersforupcomingsession.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|solutionrelative:gymmanagementpl\\views\\booking\\getmembersforupcomingsession.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|d:\\route .net\\assignment\\mvc\\mvcgymproject\\gymmanagementsystemsolution\\gymmanagementpl\\controllers\\sessioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|solutionrelative:gymmanagementpl\\controllers\\sessioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|d:\\route .net\\assignment\\mvc\\mvcgymproject\\gymmanagementsystemsolution\\gymmanagementpl\\views\\booking\\getmembersforongoingsessions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|solutionrelative:gymmanagementpl\\views\\booking\\getmembersforongoingsessions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|d:\\route .net\\assignment\\mvc\\mvcgymproject\\gymmanagementsystemsolution\\gymmanagementpl\\views\\session\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|solutionrelative:gymmanagementpl\\views\\session\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|d:\\route .net\\assignment\\mvc\\mvcgymproject\\gymmanagementsystemsolution\\gymmanagementpl\\views\\session\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|solutionrelative:gymmanagementpl\\views\\session\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|d:\\route .net\\assignment\\mvc\\mvcgymproject\\gymmanagementsystemsolution\\gymmanagementpl\\views\\session\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|solutionrelative:gymmanagementpl\\views\\session\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|d:\\route .net\\assignment\\mvc\\mvcgymproject\\gymmanagementsystemsolution\\gymmanagementpl\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C245EAC-87FD-4ADC-92A6-CE6DE64F95FB}|GymManagementPL\\GymManagementPL.csproj|solutionrelative:gymmanagementpl\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
     {
-      "Orientation": 0,
+      "Orientation": 1,
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Views\\Session\\Delete.cshtml",
-              "RelativeDocumentMoniker": "GymManagementPL\\Views\\Session\\Delete.cshtml",
-              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Views\\Session\\Delete.cshtml",
-              "RelativeToolTip": "GymManagementPL\\Views\\Session\\Delete.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-28T17:03:37.75Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "SessionService.cs",
-              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementBLL\\Services\\Classes\\SessionService.cs",
-              "RelativeDocumentMoniker": "GymManagementBLL\\Services\\Classes\\SessionService.cs",
-              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementBLL\\Services\\Classes\\SessionService.cs",
-              "RelativeToolTip": "GymManagementBLL\\Services\\Classes\\SessionService.cs",
-              "ViewState": "AgIAAHoAAAAAAAAAAAAiwIsAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T11:26:36.39Z",
+              "Title": "GetMembersForUpcomingSession.cshtml",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Views\\Booking\\GetMembersForUpcomingSession.cshtml",
+              "RelativeDocumentMoniker": "GymManagementPL\\Views\\Booking\\GetMembersForUpcomingSession.cshtml",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Views\\Booking\\GetMembersForUpcomingSession.cshtml",
+              "RelativeToolTip": "GymManagementPL\\Views\\Booking\\GetMembersForUpcomingSession.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T06:35:56.725Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "SessionController.cs",
-              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Controllers\\SessionController.cs",
-              "RelativeDocumentMoniker": "GymManagementPL\\Controllers\\SessionController.cs",
-              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Controllers\\SessionController.cs",
-              "RelativeToolTip": "GymManagementPL\\Controllers\\SessionController.cs",
-              "ViewState": "AgIAAHYAAAAAAAAAAAAuwKMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-28T08:09:44.278Z",
+              "Title": "GetMembersForOngoingSessions.cshtml",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Views\\Booking\\GetMembersForOngoingSessions.cshtml",
+              "RelativeDocumentMoniker": "GymManagementPL\\Views\\Booking\\GetMembersForOngoingSessions.cshtml",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Views\\Booking\\GetMembersForOngoingSessions.cshtml",
+              "RelativeToolTip": "GymManagementPL\\Views\\Booking\\GetMembersForOngoingSessions.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T06:30:58.368Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Views\\Session\\Index.cshtml",
-              "RelativeDocumentMoniker": "GymManagementPL\\Views\\Session\\Index.cshtml",
-              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Views\\Session\\Index.cshtml",
-              "RelativeToolTip": "GymManagementPL\\Views\\Session\\Index.cshtml",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAswG4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-28T09:48:24.951Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Views\\Session\\Details.cshtml",
-              "RelativeDocumentMoniker": "GymManagementPL\\Views\\Session\\Details.cshtml",
-              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Views\\Session\\Details.cshtml",
-              "RelativeToolTip": "GymManagementPL\\Views\\Session\\Details.cshtml",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFsAAABfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-28T09:47:41.193Z"
+              "DocumentIndex": 2,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "GymManagementPL\\Controllers\\BookingController.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\MVC\\MVCGymProject\\GymManagementSystemSolution\\GymManagementPL\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "GymManagementPL\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T06:19:18.946Z",
+              "EditorCaption": ""
             }
           ]
         }

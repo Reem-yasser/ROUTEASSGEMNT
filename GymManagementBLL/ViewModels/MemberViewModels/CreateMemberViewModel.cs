@@ -1,5 +1,6 @@
 ﻿using GYMMANGMENTDAL.Entities;
 using GYMMANGMENTDAL.Entities.Enums;
+using Microsoft.AspNetCore.Http;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
@@ -11,6 +12,11 @@ namespace GymManagementBLL.ViewModels.MemberViewModels
 {
     public class CreateMemberViewModel
     {
+        [Required(ErrorMessage ="Profile Photo Is Required")]
+        [Display(Name="Profile Photo")]
+        public IFormFile PhotoFile { get; set; } = null!;
+
+
         [Required(ErrorMessage ="Name Is Required")]
         [StringLength(50,MinimumLength = 2, ErrorMessage ="Name Must Be Between 2 And 50 Char")]
         //^ start $ end  [] group of letter allowed \s means space are allowed + means we han have one or more of the expression if i change + to * means zero or more  

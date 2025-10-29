@@ -1,4 +1,5 @@
 ﻿using AutoMapper;
+using GymManagementBLL.Services.AttachmentService;
 using GymManagementBLL.Services.Interfaces;
 using GymManagementBLL.ViewModels.MemberViewModels;
 using GymManagementDAL.Repositories.Classes;
@@ -18,13 +19,15 @@ namespace GymManagementBLL.Services.Classes
     {
         private readonly IUnitOfWork _unitOfWork;
         private readonly IMapper _mapper;
+        private readonly IAttachmentService _attachmentService;
 
         //ask clr for creating object from services
         // CLR WILL INJECT ADDRESS OF OBJECT IN CONSTRUCTOR
-        public MemberServices(IUnitOfWork unitOfWork , IMapper mapper)
+        public MemberServices(IUnitOfWork unitOfWork , IMapper mapper , IAttachmentService attachmentService)
         {
             _unitOfWork = unitOfWork;
             _mapper = mapper;
+            _attachmentService = attachmentService;
         }
 
         public IEnumerable<MemberVeiwModel> GetAllMembers()
@@ -72,21 +75,25 @@ namespace GymManagementBLL.Services.Classes
         {
             try
             {
-                //// check If Phone EXISTS
-                //var phoneExists = _memberRopository.GetAll(x => x.Phone == createdMember.Phone).Any();
-
-                //// check If Email EXISTS
-                //var EmailExists = _memberRopository.GetAll(x => x.Email == createdMember.Email).Any();
-
-                //// If one of them Existe Return False
-                //if (EmailExists || phoneExists) return false;
 
                 if (IsEmailExists(createdMember.Email) || IsPhoneExists(createdMember.Phone)) return false;
 
+                var PhotoName = _attachmentService.Upload("Members", createdMember.PhotoFile);
+                if(string.IsNullOrEmpty(PhotoName)) return false;
+
+
                 //if not add member and return true if added
                 var MemberEntity = _mapper.Map<CreateMemberViewModel , Member>(createdMember);
+                MemberEntity.Photo=PhotoName;
                 _unitOfWork.GetRepository<Member>().Add(MemberEntity); // ADDED LOCALLY
-                return _unitOfWork.SaveChanges()>0;
+                var IsCreated = _unitOfWork.SaveChanges()>0;
+                if (!IsCreated)
+                {
+                    _attachmentService.Delete("Members",PhotoName);
+                    return false;
+                }
+                else
+                    return IsCreated;
             }
             catch (Exception)
             {
@@ -157,7 +164,10 @@ namespace GymManagementBLL.Services.Classes
                     }
                 }
                 MemberRepo.Delete(Member);
-                return _unitOfWork.SaveChanges() >0;
+                var IsDeleted=_unitOfWork.SaveChanges() >0;
+                if(IsDeleted)
+                    _attachmentService.Delete(Member.Photo,"Members");
+                 return IsDeleted;
             }
             catch 
             {

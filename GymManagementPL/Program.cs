@@ -1,10 +1,13 @@
 using GymManagementBLL;
+using GymManagementBLL.Services.AttachmentService;
 using GymManagementBLL.Services.Classes;
 using GymManagementBLL.Services.Interfaces;
 using GymManagementDAL.Data.DataSeed;
+using GymManagementDAL.Entities;
 using GymManagementDAL.Repositories.Classes;
 using GymManagementDAL.Repositories.Interfaces;
 using GYMMANGMENTDAL.Data.Contexts;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Identity.Client;
 namespace GymManagementPL
@@ -32,21 +35,43 @@ namespace GymManagementPL
             builder.Services.AddAutoMapper(x => x.AddProfile(new MappingProfiles()));
             builder.Services.AddScoped<IAnalyticsService, AnalyticsService>();
             builder.Services.AddScoped<IMemberServices,MemberServices>();
+            builder.Services.AddScoped<IMembershipService,MembershipService>();
             builder.Services.AddScoped<ITrainerService,TrainerService>();
             builder.Services.AddScoped<IPlanService,PlanService>();
             builder.Services.AddScoped<ISessionService,SessionService>();
+            builder.Services.AddScoped<IAttachmentService,AttachmentService>();
+            builder.Services.AddScoped<IBookingRepository, BookingRepository>();
+            builder.Services.AddScoped<IBookingService, BookingService>();
+            builder.Services.AddScoped<IMembershipRepository, MembershipRepository>();
+            builder.Services.AddScoped<ISessionRepository, SessionRepository>();
+            builder.Services.AddScoped<IAccountService, AccountService>();
+            builder.Services.AddIdentity<ApplicationUser, IdentityRole>(conf => 
+            {
+                conf.User.RequireUniqueEmail=true;
+            }) .AddEntityFrameworkStores<GymDbContext>();
+
+            builder.Services.ConfigureApplicationCookie(option =>
+            {
+                option.LoginPath = "/Account/Login";
+                option.AccessDeniedPath = "/Account/AccessDenied";
+            });
+
 
 
             var app = builder.Build();
 
 
             #region Migeate Database - Data Seeding
+
             using var Scope = app.Services.CreateScope();
             var dbContext = Scope.ServiceProvider.GetRequiredService<GymDbContext>();
+            var roleManger = Scope.ServiceProvider.GetRequiredService<RoleManager<IdentityRole>>();
+            var userManger = Scope.ServiceProvider.GetRequiredService<UserManager<ApplicationUser>>();
             var PendingMigrations = dbContext.Database.GetPendingMigrations();
             if (PendingMigrations?.Any() ?? false)
                 dbContext.Database.Migrate();
             GymDbContextSeeding.SeedData(dbContext);
+            IdentityDbContextSeeding.SeedData(roleManger, userManger);
             #endregion
 
 
@@ -63,6 +88,8 @@ namespace GymManagementPL
 
             app.UseRouting();
 
+
+            app.UseAuthentication();
             app.UseAuthorization();
 
            
@@ -72,7 +99,7 @@ namespace GymManagementPL
             //BaseUrl/Controller/Action/Id*optional*
             app.MapControllerRoute(
                 name: "default",
-                pattern: "{controller=Home}/{action=Index}/{id:int?}");
+                pattern: "{controller=Account}/{action=Login}/{id:?}");
 
             app.Run();
         }

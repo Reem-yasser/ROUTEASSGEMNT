@@ -38,6 +38,9 @@ namespace GymManagementDAL.Repositories.Classes
 
         public void Update(TEntity entity) => _dbContext.Set<TEntity>().Update(entity);
 
+        public bool Exists(Func<TEntity, bool> predicate) => _dbContext.Set<TEntity>().Any(predicate);
+        
+
 
 
     }

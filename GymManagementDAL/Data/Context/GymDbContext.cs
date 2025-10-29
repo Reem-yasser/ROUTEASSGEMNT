@@ -1,4 +1,7 @@
-﻿using GYMMANGMENTDAL.Entities;
+﻿using GymManagementDAL.Entities;
+using GYMMANGMENTDAL.Entities;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
@@ -9,25 +12,31 @@ using System.Threading.Tasks;
 
 namespace GYMMANGMENTDAL.Data.Contexts
 {
-    public class GymDbContext : DbContext
+    public class GymDbContext : IdentityDbContext<ApplicationUser> 
     {
         
         public GymDbContext(DbContextOptions<GymDbContext> options) : base(options)
         {
         }
 
-        //protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-        //{
-        //    optionsBuilder.UseSqlServer("Server =localhost\\SQLEXPRESS;Database=GymManagement;Trusted_Connection=true;TrustServerCertificate=true");
-        //}
-
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
+            base.OnModelCreating(modelBuilder);
             modelBuilder.ApplyConfigurationsFromAssembly(Assembly.GetExecutingAssembly());
+            modelBuilder.Entity<ApplicationUser>(eb =>
+            {
+                eb.Property(x => x.FirstName)
+                .HasColumnType("varchar")
+                .HasMaxLength(50);
+
+                eb.Property(x => x.LastName)
+                .HasColumnType("varchar")
+                .HasMaxLength(50);
+
+            });
         }
 
         #region DbSets
-
         public DbSet<Member> Members { get; set; }
 
         public DbSet<HealthRecord> HealthRecords { get; set; }
