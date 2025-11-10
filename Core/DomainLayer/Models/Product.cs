@@ -15,11 +15,11 @@ namespace DomainLayer.Models
 
 
         public int BrandId { get; set; }
-        public ProductBrand ProductBrand { get; set; }
+        public ProductBrand ProductBrand { get; set; }=null!;
 
 
         public int TypeId { get; set; }
-        public ProductType ProductType { get; set; }
+        public ProductType ProductType { get; set; } = null!;
 
     }
 }

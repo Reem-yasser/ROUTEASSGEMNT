@@ -19,3 +19,4 @@ D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\Presis
 D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresistenceLayer\obj\Debug\net8.0\refint\PresistenceLayer.dll
 D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresistenceLayer\obj\Debug\net8.0\PresistenceLayer.pdb
 D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresistenceLayer\obj\Debug\net8.0\ref\PresistenceLayer.dll
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Infrastructure\PresistenceLayer\obj\Debug\net8.0\PresistenceLayer.sourcelink.json

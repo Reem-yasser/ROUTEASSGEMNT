@@ -3,12 +3,16 @@ using DomainLayer.Contracts;
 using Microsoft.EntityFrameworkCore;
 using PresistenceLayer;
 using PresistenceLayer.Data;
+using PresistenceLayer.Repositories;
+using ServiceAbstractionLayer;
+using ServicesLayer;
+using System.Threading.Tasks;
 
 namespace StoreSystem
 {
     public class Program
     {
-        public static void Main(string[] args)
+        public static async Task Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
 
@@ -25,13 +29,16 @@ namespace StoreSystem
             });
 
             builder.Services.AddScoped<IDataSeeding, DataSeeding>();
+            builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
+            builder.Services.AddAutoMapper((X) => { },typeof(ServiceLayerAssemblyReference).Assembly);
+            builder.Services.AddScoped<IServiceManager, ServiceManager>();
             #endregion
 
             var app = builder.Build();
 
             using var scope= app.Services.CreateScope();
             var seedObj = scope.ServiceProvider.GetRequiredService<IDataSeeding>();
-            seedObj.DataSeed();
+            await seedObj.DataSeedAsync();
 
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())
@@ -44,7 +51,7 @@ namespace StoreSystem
 
             app.UseAuthorization();
 
-
+            app.UseStaticFiles();
             app.MapControllers();
 
             app.Run();

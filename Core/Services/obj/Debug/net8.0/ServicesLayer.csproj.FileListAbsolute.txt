@@ -17,3 +17,4 @@ D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\Services\obj\Deb
 D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\Services\obj\Debug\net8.0\refint\ServicesLayer.dll
 D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\Services\obj\Debug\net8.0\ServicesLayer.pdb
 D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\Services\obj\Debug\net8.0\ref\ServicesLayer.dll
+D:\ROUTE .NET\Assignment\API\SESSION01\StoreSystemSolution\Core\Services\obj\Debug\net8.0\ServicesLayer.sourcelink.json
