@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Perisistence\\Data\\Migrations\\20251125180606_ProductModuleTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:E-Commerce.Perisistence\\Data\\Migrations\\20251125180606_ProductModuleTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9038B2A1-7F24-4030-81D7-98DAA1CCE850}|E-Commerce.Web\\E-Commerce.Web.csproj|d:\\route .net\\assignment\\api\\project with aliaa\\e-commercesolution\\e-commerce.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9038B2A1-7F24-4030-81D7-98DAA1CCE850}|E-Commerce.Web\\E-Commerce.Web.csproj|solutionrelative:e-commerce.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9038B2A1-7F24-4030-81D7-98DAA1CCE850}|E-Commerce.Web\\E-Commerce.Web.csproj|d:\\route .net\\assignment\\api\\project with aliaa\\e-commercesolution\\e-commerce.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9038B2A1-7F24-4030-81D7-98DAA1CCE850}|E-Commerce.Web\\E-Commerce.Web.csproj|solutionrelative:e-commerce.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CF60F3A-6E85-4A97-A278-F7FFFF289394}|E-Commerce.Perisistence\\E-Commerce.Perisistence.csproj|d:\\route .net\\assignment\\api\\project with aliaa\\e-commercesolution\\e-commerce.perisistence\\data\\dbcontexts\\storedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CF60F3A-6E85-4A97-A278-F7FFFF289394}|E-Commerce.Perisistence\\E-Commerce.Perisistence.csproj|solutionrelative:e-commerce.perisistence\\data\\dbcontexts\\storedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CF60F3A-6E85-4A97-A278-F7FFFF289394}|E-Commerce.Perisistence\\E-Commerce.Perisistence.csproj|d:\\route .net\\assignment\\api\\project with aliaa\\e-commercesolution\\e-commerce.perisistence\\data\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CF60F3A-6E85-4A97-A278-F7FFFF289394}|E-Commerce.Perisistence\\E-Commerce.Perisistence.csproj|solutionrelative:e-commerce.perisistence\\data\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5422F86-F931-40FA-92FC-FD21B7B217D1}|E-Commerce.Domain\\E-Commerce.Domain.csproj|d:\\route .net\\assignment\\api\\project with aliaa\\e-commercesolution\\e-commerce.domain\\entities\\productmodule\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5422F86-F931-40FA-92FC-FD21B7B217D1}|E-Commerce.Domain\\E-Commerce.Domain.csproj|solutionrelative:e-commerce.domain\\entities\\productmodule\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5422F86-F931-40FA-92FC-FD21B7B217D1}|E-Commerce.Domain\\E-Commerce.Domain.csproj|d:\\route .net\\assignment\\api\\project with aliaa\\e-commercesolution\\e-commerce.domain\\entities\\productmodule\\productbrand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5422F86-F931-40FA-92FC-FD21B7B217D1}|E-Commerce.Domain\\E-Commerce.Domain.csproj|solutionrelative:e-commerce.domain\\entities\\productmodule\\productbrand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5422F86-F931-40FA-92FC-FD21B7B217D1}|E-Commerce.Domain\\E-Commerce.Domain.csproj|d:\\route .net\\assignment\\api\\project with aliaa\\e-commercesolution\\e-commerce.domain\\entities\\productmodule\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5422F86-F931-40FA-92FC-FD21B7B217D1}|E-Commerce.Domain\\E-Commerce.Domain.csproj|solutionrelative:e-commerce.domain\\entities\\productmodule\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5422F86-F931-40FA-92FC-FD21B7B217D1}|E-Commerce.Domain\\E-Commerce.Domain.csproj|d:\\route .net\\assignment\\api\\project with aliaa\\e-commercesolution\\e-commerce.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5422F86-F931-40FA-92FC-FD21B7B217D1}|E-Commerce.Domain\\E-Commerce.Domain.csproj|solutionrelative:e-commerce.domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251125180606_ProductModuleTables.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Perisistence\\Data\\Migrations\\20251125180606_ProductModuleTables.cs",
+              "RelativeDocumentMoniker": "E-Commerce.Perisistence\\Data\\Migrations\\20251125180606_ProductModuleTables.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Perisistence\\Data\\Migrations\\20251125180606_ProductModuleTables.cs",
+              "RelativeToolTip": "E-Commerce.Perisistence\\Data\\Migrations\\20251125180606_ProductModuleTables.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:06:06.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Web\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "E-Commerce.Web\\appsettings.Development.json",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Web\\appsettings.Development.json",
+              "RelativeToolTip": "E-Commerce.Web\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T17:59:40.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Web\\Program.cs",
+              "RelativeDocumentMoniker": "E-Commerce.Web\\Program.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Web\\Program.cs",
+              "RelativeToolTip": "E-Commerce.Web\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABUAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T17:56:20.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StoreDbContext.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Perisistence\\Data\\DbContexts\\StoreDbContext.cs",
+              "RelativeDocumentMoniker": "E-Commerce.Perisistence\\Data\\DbContexts\\StoreDbContext.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Perisistence\\Data\\DbContexts\\StoreDbContext.cs",
+              "RelativeToolTip": "E-Commerce.Perisistence\\Data\\DbContexts\\StoreDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T17:51:58.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Perisistence\\Data\\Configurations\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "E-Commerce.Perisistence\\Data\\Configurations\\ProductConfiguration.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Perisistence\\Data\\Configurations\\ProductConfiguration.cs",
+              "RelativeToolTip": "E-Commerce.Perisistence\\Data\\Configurations\\ProductConfiguration.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T17:42:27.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Domain\\Entities\\ProductModule\\Product.cs",
+              "RelativeDocumentMoniker": "E-Commerce.Domain\\Entities\\ProductModule\\Product.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Domain\\Entities\\ProductModule\\Product.cs",
+              "RelativeToolTip": "E-Commerce.Domain\\Entities\\ProductModule\\Product.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T17:29:08.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductBrand.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Domain\\Entities\\ProductModule\\ProductBrand.cs",
+              "RelativeDocumentMoniker": "E-Commerce.Domain\\Entities\\ProductModule\\ProductBrand.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Domain\\Entities\\ProductModule\\ProductBrand.cs",
+              "RelativeToolTip": "E-Commerce.Domain\\Entities\\ProductModule\\ProductBrand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T17:35:51.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductType.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Domain\\Entities\\ProductModule\\ProductType.cs",
+              "RelativeDocumentMoniker": "E-Commerce.Domain\\Entities\\ProductModule\\ProductType.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Domain\\Entities\\ProductModule\\ProductType.cs",
+              "RelativeToolTip": "E-Commerce.Domain\\Entities\\ProductModule\\ProductType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T17:35:51.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Domain\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "E-Commerce.Domain\\Entities\\BaseEntity.cs",
+              "ToolTip": "D:\\ROUTE .NET\\Assignment\\API\\Project With Aliaa\\E-CommerceSolution\\E-Commerce.Domain\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "E-Commerce.Domain\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T17:33:20.324Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
